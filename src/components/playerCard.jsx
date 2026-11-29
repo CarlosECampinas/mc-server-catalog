@@ -31,53 +31,30 @@ export default function PlayerCard({ playerId }) {
 
   return (
     <div
-      id="player-card"
-      className="flex h-full w-full min-w-0 flex-col items-center gap-5 rounded-2xl border border-white/10 bg-gray-900 p-4 text-white shadow-lg transition hover:border-lime-300/20 sm:p-5 md:flex-row md:items-stretch"
+      className="flex h-full w-full min-w-0 flex-col gap-5 rounded-2xl border border-white/10 bg-gray-900 p-4 text-white shadow-lg transition hover:border-lime-300/20 sm:p-5"
     >
-      {/* Skin 3D */}
-      <div className="flex min-h-52 w-full shrink-0 items-center justify-center rounded-xl border border-white/5 bg-gradient-to-br from-gray-800 to-gray-950 p-2 md:w-44 lg:w-48">
+      <div className="flex min-h-[260px] w-full items-center justify-center overflow-hidden rounded-2xl border border-white/5 bg-gradient-to-br from-gray-800 via-gray-900 to-gray-950 p-3">
         <Skin3D skinUrl={skynUrl} capeUrl={capeUrl} />
       </div>
 
-      {/* Info + Mods */}
-      <div className="flex-1 min-w-0 w-full flex flex-col justify-between gap-4">
-        <div
-          id="player-info"
-          className="grid grid-cols-1 gap-3 rounded-xl border border-white/10 bg-gray-950/70 p-4 sm:grid-cols-2"
-        >
-          <div className="min-w-0">
-            <span className="block text-[10px] font-bold uppercase tracking-[0.18em] text-lime-300/80">
-              Nickname
-            </span>
-            <h2
-              className="text-base sm:text-lg font-bold text-white truncate"
-              title={nickname}
-            >
-              {nickname}
-            </h2>
-          </div>
+      <div className="min-w-0">
+        <span className="block text-[10px] font-bold uppercase tracking-[0.18em] text-lime-300/80">Jogador</span>
+        <h2 className="mt-1 truncate text-xl font-extrabold tracking-tight sm:text-2xl" title={nickname}>
+          {nickname}
+        </h2>
+        <p className="mt-1 truncate text-sm text-gray-400" title={name}>{name}</p>
+      </div>
 
-          <div className="min-w-0">
-            <span className="block text-[10px] font-bold uppercase tracking-[0.18em] text-lime-300/80">
-              Name
-            </span>
-            <h3
-              className="text-base sm:text-lg font-semibold text-gray-200 truncate"
-              title={name}
-            >
-              {name}
-            </h3>
-          </div>
+      <div className="border-t border-white/10 pt-4">
+        <div className="mb-3 flex items-center justify-between gap-3">
+          <h3 className="text-xs font-bold uppercase tracking-[0.18em] text-gray-400">Mods em destaque</h3>
+          <span className="rounded-full border border-white/10 bg-gray-950 px-2.5 py-1 text-[10px] font-semibold text-gray-400">
+            {[mod1, mod2].filter(Boolean).length} {[mod1, mod2].filter(Boolean).length === 1 ? "mod" : "mods"}
+          </span>
         </div>
-
-        <div id="player-mods" className="flex flex-col gap-2 min-w-0">
-          <h4 className="text-xs font-bold uppercase tracking-[0.18em] text-gray-400">
-            Mods em destaque
-          </h4>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 min-w-0">
-            {mod1 && <ModCard modId={mod1} />}
-            {mod2 && <ModCard modId={mod2} />}
-          </div>
+        <div className="grid min-w-0 grid-cols-1 gap-2">
+          {mod1 && <ModCard modId={mod1} previewOnClick />}
+          {mod2 && <ModCard modId={mod2} previewOnClick />}
         </div>
       </div>
     </div>

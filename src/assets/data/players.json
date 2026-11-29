@@ -5,7 +5,7 @@
     "name": "Carlos Eduardo",
     "playerSkinImage": "/imgs/skins/SolApolo_21.png",
     "capeUrl": "/imgs/capes/CoinCape.png",
-    "mod1": "RF_Tools",
+    "mod1": "oritech",
     "mod2": null
   },
   {
@@ -34,7 +34,7 @@
     "playerSkinImage": "/imgs/skins/feryzar.png",
     "capeUrl": "/imgs/capes/BlackMoon.png",
     "mod1": "Meka",
-    "mod2": null
+    "mod2": "flux"
   },
   {
     "id": "Hunter",

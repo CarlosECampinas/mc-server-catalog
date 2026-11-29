@@ -1,13 +1,15 @@
 import { useEffect, useState } from "react";
 import modList from "../assets/data/mods.json";
 
-export default function ModCard({ modId }) {
+export default function ModCard({ modId, previewOnClick = false }) {
   const [showAddons, setShowAddons] = useState(false);
+  const [showDetails, setShowDetails] = useState(false);
 
   const mod = modList.mods.find((m) => m.id === modId);
   const modName = mod ? mod.name : "Unknown Mod";
   const modlogoUrl = mod ? mod.modLogoUrl : "";
   const modLink = mod?.modLink || mod?.link || "#";
+  const hasModLink = modLink !== "#";
 
   // Resolve os IDs dos addons para os respectivos mods do catálogo.
   const validAddons = Array.isArray(mod?.addons)
@@ -22,71 +24,125 @@ export default function ModCard({ modId }) {
   const hasRelatedMods = validAddons.length > 0 || relatedMods.length > 0;
 
   useEffect(() => {
-    if (!showAddons) return;
+    if (!showAddons && !showDetails) return;
 
     const closeOnEscape = (event) => {
-      if (event.key === "Escape") setShowAddons(false);
+      if (event.key === "Escape") {
+        setShowAddons(false);
+        setShowDetails(false);
+      }
     };
 
     window.addEventListener("keydown", closeOnEscape);
     return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [showAddons]);
+  }, [showAddons, showDetails]);
 
   return (
     <div
       id={`mod-${modId}`}
-      className="h-fit w-full rounded-xl border border-white/10 bg-gray-900 p-3 text-white shadow-sm transition hover:border-lime-300/20 sm:p-4"
+      className="flex h-full w-full flex-col rounded-xl border border-white/10 bg-gray-900 p-3 text-white shadow-sm transition hover:border-lime-300/20 sm:p-4"
     >
-      <div className="flex flex-col xs:flex-row sm:flex-row items-center sm:items-start gap-3 sm:gap-4">
+      <div className="flex min-w-0 flex-1 items-center gap-3 sm:gap-4">
         {/* Logo responsiva com tamanho controlado */}
-        <a
-          href={modLink}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/5 bg-gray-950 p-1.5 sm:h-20 sm:w-20"
-        >
-          {modlogoUrl ? (
-            <img
-              src={modlogoUrl}
-              alt={modName}
-              className="w-full h-full object-contain"
-              loading="lazy"
-            />
-          ) : (
-            <span className="text-xs font-bold text-gray-400">MOD</span>
-          )}
-        </a>
-
-        {/* Informações e botão condicional */}
-        <div className="flex-1 min-w-0 w-full text-center sm:text-left flex flex-col justify-between gap-2">
+        {previewOnClick ? (
+          <button
+            type="button"
+            onClick={() => setShowDetails(true)}
+            aria-label={`Ver detalhes de ${modName}`}
+            className="flex h-16 w-16 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-white/5 bg-gray-950 p-1.5 transition hover:border-lime-300/40 sm:h-20 sm:w-20"
+          >
+            {modlogoUrl ? (
+              <img src={modlogoUrl} alt={modName} className="h-full w-full object-contain" loading="lazy" />
+            ) : (
+              <span className="text-xs font-bold text-gray-400">MOD</span>
+            )}
+          </button>
+        ) : hasModLink ? (
           <a
             href={modLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="block min-w-0 group"
+            className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/5 bg-gray-950 p-1.5 sm:h-20 sm:w-20"
           >
-            <h3
-              title={modName}
-              className="truncate text-base font-bold transition-colors group-hover:text-lime-300 sm:text-lg"
-            >
-              {modName}
-            </h3>
-            <h4 className="truncate text-xs text-gray-500 sm:text-sm">
-              V: {mod ? mod.version : "Unknown"}
-            </h4>
+            {modlogoUrl ? (
+              <img src={modlogoUrl} alt={modName} className="h-full w-full object-contain" loading="lazy" />
+            ) : (
+              <span className="text-xs font-bold text-gray-400">MOD</span>
+            )}
           </a>
+        ) : (
+          <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/5 bg-gray-950 p-1.5 sm:h-20 sm:w-20">
+            {modlogoUrl ? (
+              <img src={modlogoUrl} alt={modName} className="h-full w-full object-contain" loading="lazy" />
+            ) : (
+              <span className="text-xs font-bold text-gray-400">MOD</span>
+            )}
+          </div>
+        )}
 
-          {hasRelatedMods && (
-            <button
-              type="button"
-              onClick={() => setShowAddons(true)}
-              className="w-full cursor-pointer rounded-lg border border-lime-300/20 bg-lime-300/10 px-3 py-1.5 text-xs font-semibold text-lime-200 transition hover:bg-lime-300/20 sm:w-fit sm:text-sm"
-            >
-              Ver mais
+        {/* Informações e botão condicional */}
+        <div className="flex min-w-0 flex-1 flex-col justify-center text-left">
+          {previewOnClick ? (
+            <button type="button" onClick={() => setShowDetails(true)} className="group block min-w-0 cursor-pointer text-left">
+              <h3 title={modName} className="truncate text-base font-bold transition-colors group-hover:text-lime-300 sm:text-lg">{modName}</h3>
+              <h4 className="truncate text-xs text-gray-500 sm:text-sm">V: {mod ? mod.version : "Unknown"}</h4>
             </button>
+          ) : hasModLink ? (
+            <a href={modLink} target="_blank" rel="noopener noreferrer" className="group block min-w-0">
+              <h3 title={modName} className="truncate text-base font-bold transition-colors group-hover:text-lime-300 sm:text-lg">{modName}</h3>
+              <h4 className="truncate text-xs text-gray-500 sm:text-sm">V: {mod ? mod.version : "Unknown"}</h4>
+            </a>
+          ) : (
+            <div className="block min-w-0">
+              <h3 title={modName} className="truncate text-base font-bold sm:text-lg">{modName}</h3>
+              <h4 className="truncate text-xs text-gray-500 sm:text-sm">V: {mod ? mod.version : "Unknown"}</h4>
+            </div>
           )}
+
         </div>
       </div>
+
+      {hasRelatedMods && (
+        <button
+          type="button"
+          onClick={() => setShowAddons(true)}
+          className="mt-3 min-h-9 w-full cursor-pointer rounded-lg border border-lime-300/20 bg-lime-300/10 px-3 py-2 text-xs font-semibold text-lime-200 transition hover:bg-lime-300/20 sm:text-sm"
+        >
+          Ver mais
+        </button>
+      )}
+
+      {showDetails && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-gray-950/80 p-4 backdrop-blur-sm" onClick={() => setShowDetails(false)}>
+          <section
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby={`mod-details-title-${modId}`}
+            className="w-full max-w-md rounded-2xl border border-white/10 bg-gray-900 p-6 text-center text-white shadow-2xl"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <div className="mx-auto mb-5 flex h-32 w-32 items-center justify-center rounded-2xl border border-white/10 bg-gray-950 p-4 sm:h-40 sm:w-40">
+              {modlogoUrl ? (
+                <img src={modlogoUrl} alt={modName} className="h-full w-full object-contain" />
+              ) : (
+                <span className="text-sm font-bold text-gray-400">MOD</span>
+              )}
+            </div>
+            <h2 id={`mod-details-title-${modId}`} className="text-xl font-bold">{modName}</h2>
+            <p className="mt-2 text-sm text-gray-400">Versão {mod ? mod.version : "desconhecida"}</p>
+            <div className="mt-6 flex justify-center gap-3">
+              {modLink !== "#" && (
+                <a href={modLink} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-lime-300/20 bg-lime-300/10 px-4 py-2 text-sm font-semibold text-lime-200 transition hover:bg-lime-300/20">
+                  Página do mod
+                </a>
+              )}
+              <button type="button" onClick={() => setShowDetails(false)} className="rounded-lg border border-white/10 bg-gray-800 px-4 py-2 text-sm font-semibold text-gray-200 transition hover:bg-gray-700">
+                Fechar
+              </button>
+            </div>
+          </section>
+        </div>
+      )}
 
       {showAddons && (
         <div

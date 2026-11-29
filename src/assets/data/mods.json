@@ -14,7 +14,11 @@
             "version": "3.16.4",
             "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/871/265/64/64/638288661913483053.png",
             "dependencies": null,
-            "addons": []
+            "addons": [
+                "irons_lib",
+                "irons_recipe_additions",
+                "geckolib"
+            ]
         },
         {
             "id": "Draconic",
@@ -23,7 +27,9 @@
             "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1494/883/256/256/638971148228275878.png",
             "modLink": "https://www.curseforge.com/minecraft/mc-mods/draconic-evolution",
             "dependencies": null,
-            "addons": []
+            "addons": [
+                "BrandonsCore"
+            ]
         },
         {
             "id": "Mystc_Agri",
@@ -31,7 +37,10 @@
             "version": "8.0.29",
             "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/930/447/64/64/638403276234356700.png",
             "dependencies": null,
-            "addons": []
+            "addons": [
+                "MysticalAgradditions",
+                "Cucumber"
+            ]
         },
         {
             "id": "Mahou",
@@ -49,7 +58,11 @@
             "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/492/672/64/64/637801316302309362.png",
             "modLink": "https://www.curseforge.com/minecraft/mc-mods/mekanism",
             "dependencies": null,
-            "addons": []
+            "addons": [
+                "MekanismGenerators",
+                "MekanismTools",
+                "mekmm"
+            ]
         },
         {
             "id": "icefire",
@@ -67,7 +80,15 @@
             "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1065/184/256/256/638598725500886388.png",
             "modLink": "https://www.curseforge.com/minecraft/mc-mods/create",
             "dependencies": null,
-            "addons": []
+            "addons": [
+                "copycats",
+                "create_simulated_additions",
+                "createaddition",
+                "create_aeronautics",
+                "createbetterfps",
+                "createdeco",
+                "create_stuff_additions"
+            ]
         },
         {
             "id": "alltheores",
@@ -307,9 +328,10 @@
             "id": "dummmmmmy",
             "name": "MmmMmmMmmmmm (Target Dummy)",
             "version": "1.21-2.1.2",
-            "modLogoUrl": "",
+            "modLogoUrl": "https://media.forgecdn.net/avatars/437/76/637680107158799278.png",
             "dependencies": null,
-            "addons": []
+            "addons": [],
+            "modLink": "https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm-fabric"
         },
         {
             "id": "dynamicsurroundings",
@@ -606,9 +628,10 @@
             "id": "rarcompat",
             "name": "RAR Compat",
             "version": "1.21-0.9.7",
-            "modLogoUrl": "",
+            "modLogoUrl": "https://media.forgecdn.net/avatars/1648/71/639052069230689782.png",
             "dependencies": null,
-            "addons": []
+            "addons": [],
+            "modLink": "https://www.curseforge.com/minecraft/mc-mods/betterarcheologycataclysmcompat"
         },
         {
             "id": "relics",
@@ -804,6 +827,373 @@
             "dependencies": null,
             "addons": [],
             "modLink": "https://modrinth.com/mod/zeta"
+        },
+        {
+            "id": "aeroworks",
+            "name": "CC-Aeroworks",
+            "version": "1.5.0",
+            "modLink": "https://modrinth.com/mod/cc-aeroworks",
+            "modLogoUrl": "https://cdn.modrinth.com/data/YJqoniYI/fe0c6c808db9dbb53b3438a2ff4cd2a06fcb16ae_96.webp",
+            "dependencies": null,
+            "addons": []
+        },
+        {
+            "id": "athena",
+            "name": "Athena",
+            "version": "1.21.1-4.0.6",
+            "modLogoUrl": "https://cdn.modrinth.com/data/b1ZV3DIJ/3dec7dd828894a4c5c6d98eaf960e9a418647b55_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/athena-ctm"
+        },
+        {
+            "id": "BrandonsCore",
+            "name": "Brandon's Core",
+            "version": "1.21.1-3.2.1.309",
+            "modLogoUrl": "https://cdn.modrinth.com/data/iFDWVIFV/88eadeb39915da8aa1afdb8fbe707b3b0fc727eb_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/brandons-core"
+        },
+        {
+            "id": "CodeChickenLib",
+            "name": "CodeChickenLib",
+            "version": "1.21.1-4.6.1.529",
+            "modLogoUrl": "https://cdn.modrinth.com/data/oANLGIut/db0e871aef9a2ca39abe8233735b2de0e08de31b_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/codechickenlib-unofficial"
+        },
+        {
+            "id": "compass_to_map_journeymap",
+            "name": "Compass to Map (JourneyMap)",
+            "version": "2.1.1",
+            "modLogoUrl": "https://media.forgecdn.net/avatars/1798/683/639139057392933100.png",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://www.curseforge.com/minecraft/mc-mods/compass-to-map"
+        },
+        {
+            "id": "copycats",
+            "name": "Create: Copycats+",
+            "version": "3.0.11-mc.1.21.1",
+            "modLogoUrl": "https://cdn.modrinth.com/data/UT2M39wf/17960b56556c644249686a22172eda0924f8bbe0_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/copycats"
+        },
+        {
+            "id": "create_simulated_additions",
+            "name": "Create: Simulated Additions",
+            "version": "0.2.3",
+            "modLogoUrl": "https://cdn.modrinth.com/data/rlv7S1aF/c3b4397ee6260b5e3d590055e8d9abb13476586d_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/create-simulated-additions"
+        },
+        {
+            "id": "createaddition",
+            "name": "Create Crafts & Additions",
+            "version": "1.7.2",
+            "modLogoUrl": "https://cdn.modrinth.com/data/kU1G12Nn/d8d1ec226747a800ba175f70ad00a80f37047cb6_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/createaddition"
+        },
+        {
+            "id": "create_aeronautics",
+            "name": "Create: Aeronautics",
+            "version": "1.21.1-1.3.3",
+            "modLogoUrl": "https://cdn.modrinth.com/data/oWaK0Q19/f66b5589924884ffd81acb27f3ccb775867a962e_96.webp",
+            "dependencies": null,
+            "addons": [
+                "aeroworks",
+                "sable"
+            ],
+            "modLink": "https://modrinth.com/mod/create-aeronautics"
+        },
+        {
+            "id": "createbetterfps",
+            "name": "Create: Better FPS",
+            "version": "1.21.1-1.1.5",
+            "modLogoUrl": "https://cdn.modrinth.com/data/lMYIHZNH/4f72dc6090f7cc20ebe314103151f86101bf4691_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/createbetterfps"
+        },
+        {
+            "id": "createdeco",
+            "name": "Create Deco",
+            "version": "2.1.3",
+            "modLogoUrl": "https://cdn.modrinth.com/data/sMvUb4Rb/b60e1330b10bd1d7b1f2c0b7337a25f73b0eb555_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/create-deco"
+        },
+        {
+            "id": "create_stuff_additions",
+            "name": "Create Stuff & Additions",
+            "version": "1.21.1-v2.1.4b",
+            "modLogoUrl": "https://cdn.modrinth.com/data/aq9qUUQG/5bdb5c6598670bae17d6295757066d43c7364d61_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/create-stuff-additions"
+        },
+        {
+            "id": "Cucumber",
+            "name": "Cucumber Library",
+            "version": "1.21.1-8.0.16",
+            "modLogoUrl": "https://cdn.modrinth.com/data/Rw1NrDzF/5e40444e9a7f1ddd64112b134b7abd833d30ee7d_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/cucumber"
+        },
+        {
+            "id": "derenderpatcher",
+            "name": "De-Render Patcher",
+            "version": "2.0.0",
+            "modLogoUrl": "https://media.forgecdn.net/avatars/1518/228/638985932067054866.png",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://www.curseforge.com/minecraft/mc-mods/draconic-evolution-render-patcher"
+        },
+        {
+            "id": "ftb_chunks",
+            "name": "FTB Chunks",
+            "version": "2101.1.24",
+            "modLogoUrl": "https://cdn.modrinth.com/data/aDOJNNsW/ebd97f2aacf72ab9c9707e142822a00f638b9006_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/ftbchunksaerospace"
+        },
+        {
+            "id": "ftb_library",
+            "name": "FTB Library",
+            "version": "2101.1.40",
+            "modLogoUrl": "https://cdn.modrinth.com/data/UNCI38gZ/95448435cb869e121d8f3db5bf42519f03dd7dcd_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/tensura-compat-ftb"
+        },
+        {
+            "id": "ftb_teams",
+            "name": "FTB Teams",
+            "version": "2101.1.12",
+            "modLogoUrl": "https://cdn.modrinth.com/data/WFWJ2H8D/cb4762214cc9dd5c97c6ad2f41790e629d0fb1af_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/better-party-x-ftb-teams"
+        },
+        {
+            "id": "fzzy_config",
+            "name": "Fzzy Config",
+            "version": "0.7.7+fix1+1.21",
+            "modLogoUrl": "https://cdn.modrinth.com/data/hYykXjDp/11f469b1bf1f201a95c2e3ddc09ca47d85c3ed53.png",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/fzzy-config"
+        },
+        {
+            "id": "geckolib",
+            "name": "GeckoLib",
+            "version": "1.21.1-4.9.5",
+            "modLogoUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/geckolib"
+        },
+        {
+            "id": "GeOre",
+            "name": "GeOre",
+            "version": "1.21.1-6.2.2",
+            "modLogoUrl": "https://cdn.modrinth.com/data/Xw6zG9hl/icon.png",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/geore"
+        },
+        {
+            "id": "guideme",
+            "name": "GuideME",
+            "version": "21.1.22",
+            "modLogoUrl": "https://cdn.modrinth.com/data/Ck4E7v7R/04e8cbe7daff69feb20bf114074475001d9c7be5.png",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/guideme"
+        },
+        {
+            "id": "hourglass",
+            "name": "Hourglass",
+            "version": "1.21-1.3.0.0-beta1",
+            "modLogoUrl": "https://cdn.modrinth.com/data/x6hwPhB5/b39a7e8fe7f236bb27fdc543be8650ed82772dd0_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/horarium"
+        },
+        {
+            "id": "irons_lib",
+            "name": "Iron's Lib",
+            "version": "1.21.1-2.4.0",
+            "modLogoUrl": "https://cdn.modrinth.com/data/9nfaJPtX/0141eb545faba9513512f751fd48d426b407a8ea_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/irons-lib"
+        },
+        {
+            "id": "irons_recipe_additions",
+            "name": "Iron's Spellbooks: Recipe Additions",
+            "version": "1.7",
+            "modLogoUrl": "https://media.forgecdn.net/avatars/1484/392/638964767444814488.png",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://www.curseforge.com/minecraft/mc-mods/irons-recipe-additions"
+        },
+        {
+            "id": "journeymap",
+            "name": "JourneyMap",
+            "version": "1.21.1-6.0.10",
+            "modLogoUrl": "https://cdn.modrinth.com/data/lfHFW1mp/a1c571a21a88f6fa59eab67829f216f65ab393ee_96.webp",
+            "dependencies": null,
+            "addons": [
+                "compass_to_map_journeymap"
+            ],
+            "modLink": "https://modrinth.com/mod/journeymap"
+        },
+        {
+            "id": "MekanismGenerators",
+            "name": "Mekanism Generators",
+            "version": "1.21.1-10.7.19.85",
+            "modLogoUrl": "https://cdn.modrinth.com/data/OFVYKsAk/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/mekanism-generators"
+        },
+        {
+            "id": "MekanismTools",
+            "name": "Mekanism Tools",
+            "version": "1.21.1-10.7.19.85",
+            "modLogoUrl": "https://cdn.modrinth.com/data/tqQpq1lt/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/mekanism-tools"
+        },
+        {
+            "id": "mekmm",
+            "name": "MekMM",
+            "version": "1.21.1-1.4.2",
+            "modLogoUrl": "",
+            "dependencies": null,
+            "addons": []
+        },
+        {
+            "id": "MysticalAgradditions",
+            "name": "Mystical Agradditions",
+            "version": "1.21.1-8.0.15",
+            "modLogoUrl": "https://cdn.modrinth.com/data/pl0jGXIx/f01fcb2bf148c812e0c53606b35229766b1a930e_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/mystical-agradditions"
+        },
+        {
+            "id": "oritech",
+            "name": "Oritech",
+            "version": "1.21.1-1.2.13",
+            "modLogoUrl": "https://cdn.modrinth.com/data/4sYI62kA/e032cbed64099e56c1d005ab7717325247b81f07_96.webp",
+            "dependencies": null,
+            "addons": [
+                "oritechthings"
+            ],
+            "modLink": "https://modrinth.com/mod/oritech"
+        },
+        {
+            "id": "oritechthings",
+            "name": "Oritech Things",
+            "version": "0.0.48",
+            "modLink": "https://www.curseforge.com/minecraft/mc-mods/oritech-things",
+            "modLogoUrl": "https://cdn.modrinth.com/data/C7tBAibK/94eea3f01436d670bc7252259202d51603e7ec70_96.webp",
+            "dependencies": null,
+            "addons": []
+        },
+        {
+            "id": "player_animation_lib",
+            "name": "Player Animator",
+            "version": "2.0.4+1.21.1",
+            "modLogoUrl": "https://cdn.modrinth.com/data/IkQufrWh/2335a6eaa0276d10cf2e09e65cbaba4f03727ca3_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/playeranimatorapi"
+        },
+        {
+            "id": "powah",
+            "name": "Powah!",
+            "version": "6.2.10",
+            "modLogoUrl": "https://cdn.modrinth.com/data/KZO4S4DO/2105466943534568c3a1a837df50fd4f5f2e3e14_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/powah"
+        },
+        {
+            "id": "sable",
+            "name": "Sable",
+            "version": "1.21.1-2.0.6",
+            "modLink": "https://modrinth.com/mod/sable",
+            "modLogoUrl": "https://cdn.modrinth.com/data/T9PomCSv/8c0a8c64c9a5a8d446d0aa23d244cb9b52314a1d.png",
+            "dependencies": null,
+            "addons": []
+        },
+        {
+            "id": "sands_of_time",
+            "name": "Sands of Time",
+            "version": "1.21.1-1.0.0",
+            "modLogoUrl": "https://cdn.modrinth.com/data/RlPpNEMQ/d7fbffd83ccf2d567c739c171c6b7b83cc16c35a_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/sands_of_time"
+        },
+        {
+            "id": "SimplySwords",
+            "name": "Simply Swords",
+            "version": "1.70.2-1.21.1",
+            "modLogoUrl": "https://cdn.modrinth.com/data/bK3Ubu9p/9d244d5a3b7a3a15ffa749d941fb6c40445afcdd_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/simply-swords"
+        },
+        {
+            "id": "SimplyTooltips",
+            "name": "Simply Tooltips",
+            "version": "0.1.5",
+            "modLogoUrl": "https://cdn.modrinth.com/data/6avVoBVB/c040fc973fff175c90ebc4382ee29d86fec98884_96.webp",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/simply-tooltips"
+        },
+        {
+            "id": "Snad",
+            "name": "Snad",
+            "version": "21.1.1",
+            "modLogoUrl": "https://cdn.modrinth.com/data/z2LdIAgk/408fd68da183cba2e61c14479e653a94651c4432.png",
+            "dependencies": null,
+            "addons": [],
+            "modLink": "https://modrinth.com/mod/snad"
+        },
+        {
+            "id": "tiabcurio",
+            "name": "TIAB Curio",
+            "version": "1.21.1-3.0.1",
+            "modLogoUrl": "",
+            "dependencies": null,
+            "addons": []
+        },
+        {
+            "id": "tiab",
+            "name": "Time Is a Bottle",
+            "version": "6.5.4",
+            "modLogoUrl": "https://cdn.modrinth.com/data/iheu8Wdl/440f76c12781b0fdfbc700f2df93812df895269b_96.webp",
+            "dependencies": null,
+            "addons": [
+                "tiabcurio"
+            ],
+            "modLink": "https://modrinth.com/mod/time-in-a-bottle-fix-tiab-fix"
         }
     ]
 }

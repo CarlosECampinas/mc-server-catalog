@@ -61,7 +61,7 @@ export default function PlayerScreen() {
             Nenhum jogador encontrado para “{searchTerm}”.
           </div>
         ) : (
-          <div className="grid w-full grid-cols-1 items-stretch gap-4 xl:grid-cols-2">
+          <div className="grid w-full grid-cols-1 items-stretch gap-4 md:grid-cols-2 2xl:grid-cols-3">
             {filtredPlayers.map((player, index) => <PlayerCard key={`${player.id}-${index}`} playerId={player.id} />)}
           </div>
         )}
