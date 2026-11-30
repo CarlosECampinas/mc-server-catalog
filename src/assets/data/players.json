@@ -6,7 +6,16 @@
     "playerSkinImage": "/imgs/skins/SolApolo_21.png",
     "capeUrl": "/imgs/capes/CoinCape.png",
     "mod1": "oritech",
-    "mod2": null
+    "mod2": "ImmersiveVehicles"
+  },
+  {
+    "id": "yukina",
+    "nickname": "YukinaTS",
+    "name": "Yukina",
+    "playerSkinImage": "/imgs/skins/null.png",
+    "capeUrl": "/imgs/capes/CoinCape.png",
+    "mod1": "Rats",
+    "mod2": "minecolonies"
   },
   {
     "id": "Naum",
@@ -34,7 +43,7 @@
     "playerSkinImage": "/imgs/skins/feryzar.png",
     "capeUrl": "/imgs/capes/BlackMoon.png",
     "mod1": "Meka",
-    "mod2": "flux"
+    "mod2": "FluxNetworks"
   },
   {
     "id": "Hunter",
@@ -64,5 +73,32 @@
     "capeUrl": "",
     "mod1": "powah",
     "mod2": "create"
+  },
+  {
+    "id": "kevin",
+    "nickname": "k_vi",
+    "name": "Kevin",
+    "playerSkinImage": "/imgs/skins/Kevin.png",
+    "capeUrl": "",
+    "mod1": "avaritia",
+    "mod2": ""
+  },
+  {
+    "id": "black",
+    "nickname": "Sr_black",
+    "name": "Sr_black",
+    "playerSkinImage": "/imgs/skins/null.png",
+    "capeUrl": "",
+    "mod1": "sgjourney",
+    "mod2": "Werewolves"
+  },
+  {
+    "id": "Quixote",
+    "nickname": "Don_Quixote",
+    "name": "Lucas",
+    "playerSkinImage": "/imgs/skins/null.png",
+    "capeUrl": "",
+    "mod1": "",
+    "mod2": ""
   }
 ]

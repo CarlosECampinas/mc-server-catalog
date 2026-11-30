@@ -8,8 +8,6 @@ export default function ModCard({ modId, previewOnClick = false }) {
   const mod = modList.mods.find((m) => m.id === modId);
   const modName = mod ? mod.name : "Unknown Mod";
   const modlogoUrl = mod ? mod.modLogoUrl : "";
-  const modLink = mod?.modLink || mod?.link || "#";
-  const hasModLink = modLink !== "#";
 
   // Resolve os IDs dos addons para os respectivos mods do catálogo.
   const validAddons = Array.isArray(mod?.addons)
@@ -17,11 +15,33 @@ export default function ModCard({ modId, previewOnClick = false }) {
         .map((addonId) => modList.mods.find((item) => item.id === addonId))
         .filter(Boolean)
     : [];
+  const validDependencies = Array.isArray(mod?.dependencies)
+    ? mod.dependencies
+        .map((dependencyId) => modList.mods.find((item) => item.id === dependencyId))
+        .filter(Boolean)
+    : [];
   const relatedMods = mod
     ? modList.mods.filter((item) => item.addons?.includes(mod.id))
     : [];
+  const requiredBy = mod
+    ? modList.mods.filter((item) => item.dependencies?.includes(mod.id))
+    : [];
 
-  const hasRelatedMods = validAddons.length > 0 || relatedMods.length > 0;
+  const hasRelatedMods =
+    validAddons.length > 0 ||
+    validDependencies.length > 0 ||
+    relatedMods.length > 0 ||
+    requiredBy.length > 0;
+
+  function scrollToMod(targetId) {
+    setShowAddons(false);
+    window.setTimeout(() => {
+      document.getElementById(`mod-${targetId}`)?.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
+    }, 0);
+  }
 
   useEffect(() => {
     if (!showAddons && !showDetails) return;
@@ -57,19 +77,6 @@ export default function ModCard({ modId, previewOnClick = false }) {
               <span className="text-xs font-bold text-gray-400">MOD</span>
             )}
           </button>
-        ) : hasModLink ? (
-          <a
-            href={modLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/5 bg-gray-950 p-1.5 sm:h-20 sm:w-20"
-          >
-            {modlogoUrl ? (
-              <img src={modlogoUrl} alt={modName} className="h-full w-full object-contain" loading="lazy" />
-            ) : (
-              <span className="text-xs font-bold text-gray-400">MOD</span>
-            )}
-          </a>
         ) : (
           <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/5 bg-gray-950 p-1.5 sm:h-20 sm:w-20">
             {modlogoUrl ? (
@@ -87,11 +94,6 @@ export default function ModCard({ modId, previewOnClick = false }) {
               <h3 title={modName} className="truncate text-base font-bold transition-colors group-hover:text-lime-300 sm:text-lg">{modName}</h3>
               <h4 className="truncate text-xs text-gray-500 sm:text-sm">V: {mod ? mod.version : "Unknown"}</h4>
             </button>
-          ) : hasModLink ? (
-            <a href={modLink} target="_blank" rel="noopener noreferrer" className="group block min-w-0">
-              <h3 title={modName} className="truncate text-base font-bold transition-colors group-hover:text-lime-300 sm:text-lg">{modName}</h3>
-              <h4 className="truncate text-xs text-gray-500 sm:text-sm">V: {mod ? mod.version : "Unknown"}</h4>
-            </a>
           ) : (
             <div className="block min-w-0">
               <h3 title={modName} className="truncate text-base font-bold sm:text-lg">{modName}</h3>
@@ -130,12 +132,7 @@ export default function ModCard({ modId, previewOnClick = false }) {
             </div>
             <h2 id={`mod-details-title-${modId}`} className="text-xl font-bold">{modName}</h2>
             <p className="mt-2 text-sm text-gray-400">Versão {mod ? mod.version : "desconhecida"}</p>
-            <div className="mt-6 flex justify-center gap-3">
-              {modLink !== "#" && (
-                <a href={modLink} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-lime-300/20 bg-lime-300/10 px-4 py-2 text-sm font-semibold text-lime-200 transition hover:bg-lime-300/20">
-                  Página do mod
-                </a>
-              )}
+            <div className="mt-6 flex justify-center">
               <button type="button" onClick={() => setShowDetails(false)} className="rounded-lg border border-white/10 bg-gray-800 px-4 py-2 text-sm font-semibold text-gray-200 transition hover:bg-gray-700">
                 Fechar
               </button>
@@ -172,17 +169,35 @@ export default function ModCard({ modId, previewOnClick = false }) {
 
             {validAddons.length > 0 && (
               <div className="mb-4">
-                <h3 className="mb-2 text-sm font-semibold text-gray-300">Addons e dependências</h3>
+                <h3 className="mb-2 text-sm font-semibold text-gray-300">Addons</h3>
                 <div className="flex flex-col gap-2">
                   {validAddons.map((addon) => (
-                    <a
+                    <button
+                      type="button"
                       key={addon.id}
-                      href={`#mod-${addon.id}`}
-                      onClick={() => setShowAddons(false)}
-                      className="rounded-lg border border-white/5 bg-gray-800 px-3 py-2 text-lime-200 transition hover:bg-gray-700 hover:underline"
+                      onClick={() => scrollToMod(addon.id)}
+                      className="rounded-lg border border-white/5 bg-gray-800 px-3 py-2 text-left text-lime-200 transition hover:bg-gray-700 hover:underline"
                     >
                       {addon.name}
-                    </a>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {validDependencies.length > 0 && (
+              <div className="mb-4">
+                <h3 className="mb-2 text-sm font-semibold text-gray-300">Dependências</h3>
+                <div className="flex flex-col gap-2">
+                  {validDependencies.map((dependency) => (
+                    <button
+                      type="button"
+                      key={dependency.id}
+                      onClick={() => scrollToMod(dependency.id)}
+                      className="rounded-lg border border-white/5 bg-gray-800 px-3 py-2 text-left text-lime-200 transition hover:bg-gray-700 hover:underline"
+                    >
+                      {dependency.name}
+                    </button>
                   ))}
                 </div>
               </div>
@@ -193,14 +208,32 @@ export default function ModCard({ modId, previewOnClick = false }) {
                 <h3 className="mb-2 text-sm font-semibold text-gray-300">Mods que se relacionam com este</h3>
                 <div className="flex flex-col gap-2">
                   {relatedMods.map((related) => (
-                    <a
+                    <button
+                      type="button"
                       key={related.id}
-                      href={`#mod-${related.id}`}
-                      onClick={() => setShowAddons(false)}
-                      className="rounded-lg border border-white/5 bg-gray-800 px-3 py-2 text-lime-200 transition hover:bg-gray-700 hover:underline"
+                      onClick={() => scrollToMod(related.id)}
+                      className="rounded-lg border border-white/5 bg-gray-800 px-3 py-2 text-left text-lime-200 transition hover:bg-gray-700 hover:underline"
                     >
                       {related.name}
-                    </a>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {requiredBy.length > 0 && (
+              <div>
+                <h3 className="mb-2 text-sm font-semibold text-gray-300">Dependência de</h3>
+                <div className="flex flex-col gap-2">
+                  {requiredBy.map((dependent) => (
+                    <button
+                      type="button"
+                      key={dependent.id}
+                      onClick={() => scrollToMod(dependent.id)}
+                      className="rounded-lg border border-white/5 bg-gray-800 px-3 py-2 text-left text-lime-200 transition hover:bg-gray-700 hover:underline"
+                    >
+                      {dependent.name}
+                    </button>
                   ))}
                 </div>
               </div>
