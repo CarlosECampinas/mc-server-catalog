@@ -1,2564 +1,1918 @@
 {
-    "mods": [
-        {
-            "id": "Iron_Spells",
-            "name": "Iron's Spells 'n Spellbooks",
-            "version": "3.16.4",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/871/265/64/64/638288661913483053.png",
-            "dependencies": [
-                "irons_lib",
-                "geckolib"
-            ],
-            "addons": [
-                "irons_recipe_additions"
-            ],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "Draconic",
-            "name": "Draconic Evolution",
-            "version": "1.21.1-3.1.4.633",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1494/883/256/256/638971148228275878.png",
-            "dependencies": [
-                "BrandonsCore"
-            ],
-            "addons": [
-                "BrandonsCore"
-            ],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "Mystc_Agri",
-            "name": "Mystical Agriculture",
-            "version": "8.0.29",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/930/447/64/64/638403276234356700.png",
-            "dependencies": [
-                "Cucumber"
-            ],
-            "addons": [
-                "MysticalAgradditions"
-            ],
-            "category": "Agricultura",
-            "tags": [
-                "agricultura",
-                "comida"
-            ]
-        },
-        {
-            "id": "Mahou",
-            "name": "Mahou Tsukai",
-            "version": "1.36.31",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/226/708/64/64/637046797172980934.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "Meka",
-            "name": "Mekanism",
-            "version": "1.21.1-10.7.19.85",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/492/672/64/64/637801316302309362.png",
-            "dependencies": null,
-            "addons": [
-                "MekanismGenerators",
-                "MekanismTools",
-                "mekmm"
-            ],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "create",
-            "name": "Create",
-            "version": "6.0.10",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1065/184/256/256/638598725500886388.png",
-            "dependencies": null,
-            "addons": [
-                "copycats",
-                "create_simulated_additions",
-                "createaddition",
-                "create_aeronautics",
-                "createdeco",
-                "create_stuff_additions"
-            ],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "alltheores",
-            "name": "All The Ores",
-            "version": "3.2.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/NAludpU5/7c45b1c5b868bcb318d640ede6227446fa0035a1_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Geração de mundo",
-            "tags": [
-                "geração de mundo"
-            ]
-        },
-        {
-            "id": "amendments",
-            "name": "Amendments",
-            "version": "1.21-2.3.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/6iTJugQR/46e156f1c798bfc3c18bd2a55567af1086674f02_96.webp",
-            "dependencies": [
-                "moonlight"
-            ],
-            "addons": [],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "another_furniture",
-            "name": "Another Furniture",
-            "version": "4.0.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/ulloLmqG/6cdf97184b145e086291c27c0ef933c512e01f08_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "appleskin",
-            "name": "AppleSkin",
-            "version": "mc1.21-3.0.9",
-            "modLogoUrl": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "architectury",
-            "name": "Architectury API",
-            "version": "13.0.12",
-            "modLogoUrl": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "artifacts",
-            "name": "Artifacts",
-            "version": "13.2.5",
-            "modLogoUrl": "https://cdn.modrinth.com/data/P0Mu4wcQ/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "ash_api",
-            "name": "Ash API",
-            "version": "21.1.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Q8xUICr6/c93f0bf8ae25d396079745ecc4f377706ef84533.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "baguettelib",
-            "name": "BaguetteLib",
-            "version": "1.21.1-2.0.7",
-            "modLogoUrl": "https://cdn.modrinth.com/data/OfKzpbRU/d007c3afd229b8e796f41174ceacd7c8f0f436cc_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "balm",
-            "name": "Balm",
-            "version": "1.21.1-21.0.67",
-            "modLogoUrl": "https://cdn.modrinth.com/data/MBAkmtvl/285b7bcfd6e525c043e640b08f3efc0cde90f7dd_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "BuildersDelight",
-            "name": "Builder's Delight",
-            "version": "1.21.1-v.1.4.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/CAASGC7r/eb6bdee7ec73680f0df2ff12824321955738cf8b.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "camera",
-            "name": "Camera Mod",
-            "version": "1.21.1-1.0.22",
-            "modLogoUrl": "https://cdn.modrinth.com/data/oiuNWinn/c91b7ba8721da7f1d4676d420e622a19443a425b.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "carryon",
-            "name": "Carry On",
-            "version": "1.21.1-2.2.6.13",
-            "modLogoUrl": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "Chunky",
-            "name": "Chunky",
-            "version": "1.4.23",
-            "modLogoUrl": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "desempenho"
-            ]
-        },
-        {
-            "id": "colossalchests",
-            "name": "Colossal Chests",
-            "version": "1.21.1-1.9.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/V8HM9qmm/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Armazenamento",
-            "tags": [
-                "armazenamento"
-            ]
-        },
-        {
-            "id": "comforts",
-            "name": "Comforts",
-            "version": "9.0.5+1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "Controlling",
-            "name": "Controlling",
-            "version": "1.21.1-19.0.7",
-            "modLogoUrl": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "coroutil",
-            "name": "CoroUtil",
-            "version": "1.21.0-1.3.9",
-            "modLogoUrl": "https://cdn.modrinth.com/data/rLLJ1OZM/7c7b819ec62d311533db06f6674ce4ebeb867a9d_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "corpsecurioscompat",
-            "name": "Corpse x Curios API Compat",
-            "version": "1.21.1-4.2.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/pJGcKPh1/5e2a59a14b112aa7814260b71adb09617cc4e4bf_96.webp",
-            "dependencies": [
-                "corpse",
-                "curios"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "corpse",
-            "name": "Corpse",
-            "version": "1.21.1-1.1.22",
-            "modLogoUrl": "https://cdn.modrinth.com/data/WrpuIfhw/032925a79197e9e23be2c6a07d994b17e3363912.png",
-            "dependencies": null,
-            "addons": [
-                "corpsecurioscompat",
-                "cosmeticcorpsecompat"
-            ],
-            "category": "Combate",
-            "tags": [
-                "combate"
-            ]
-        },
-        {
-            "id": "cosmeticarmorreworked",
-            "name": "Cosmetic Armor Reworked",
-            "version": "1.21.1-v1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/VrbUxhCI/e4bbd29637ca79b9e9bd58dee27f26f1d1764b6d_96.webp",
-            "dependencies": null,
-            "addons": [
-                "cosmeticcorpsecompat"
-            ],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "cosmeticcorpsecompat",
-            "name": "Cosmetic Armor x Corpse Compat",
-            "version": "1.21.1-1.0.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/VrbUxhCI/e4bbd29637ca79b9e9bd58dee27f26f1d1764b6d_96.webp",
-            "dependencies": [
-                "corpse",
-                "cosmeticarmorreworked"
-            ],
-            "addons": [],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "crystalix",
-            "name": "Crystalix",
-            "version": "3.0.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/tnxhDX6A/99b3517aecae9b6d15bcedbdff6c46a759ab3aac_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "curios",
-            "name": "Curios API",
-            "version": "9.6.1-1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png",
-            "dependencies": null,
-            "addons": [
-                "corpsecurioscompat"
-            ],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "cyclopscore",
-            "name": "Cyclops Core",
-            "version": "1.21.1-1.30.2",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Z9DM0LJ4/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "DramaticDoors",
-            "name": "Dramatic Doors",
-            "version": "1.21.1-3.3.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/aQ7h7gal/8a00e145dbd34a075bf3c8cc5a0c8562474d6898_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "dummmmmmy",
-            "name": "MmmMmmMmmmmm (Target Dummy)",
-            "version": "1.21-2.1.2",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/437/76/637680107158799278.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Combate",
-            "tags": [
-                "combate"
-            ]
-        },
-        {
-            "id": "dynamicsurroundings",
-            "name": "Dynamic Surroundings: Remastered",
-            "version": "1.21.1-0.4.9",
-            "modLogoUrl": "https://cdn.modrinth.com/data/4TSI7dRt/32645cba83aa040ff7d803ae97f7709251abaeb0_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "elevatorid",
-            "name": "Elevator Mod",
-            "version": "1.21.1-1.11.4",
-            "modLogoUrl": "https://cdn.modrinth.com/data/hi2dSXTu/8ed4be9e8cbef13f333a0c285468379824a83b5e_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "endrem",
-            "name": "End Remastered",
-            "version": "1.21.1-6.3.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/ZJTGwAND/c3ef9ecaecdf6ebe10623afbf60e25da211fe235_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Geração de mundo",
-            "tags": [
-                "geração de mundo"
-            ]
-        },
-        {
-            "id": "entityculling",
-            "name": "Entity Culling",
-            "version": "1.12.2-mc1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Desempenho",
-            "tags": [
-                "desempenho",
-                "cliente"
-            ]
-        },
-        {
-            "id": "ExplorersCompass",
-            "name": "Explorer's Compass",
-            "version": "1.21.1-3.4.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/RV1qfVQ8/8f36254e98a4caa95684fcf4dbe72c2264c98cfc.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "FarmersDelight",
-            "name": "Farmer's Delight",
-            "version": "1.21.1-1.3.4",
-            "modLogoUrl": "https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Agricultura",
-            "tags": [
-                "agricultura",
-                "comida"
-            ]
-        },
-        {
-            "id": "ferritecore",
-            "name": "FerriteCore",
-            "version": "7.0.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "desempenho"
-            ]
-        },
-        {
-            "id": "FramedBlocks",
-            "name": "FramedBlocks",
-            "version": "10.6.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/wbgfS34j/9e1c5293570d9822e51b99a385e25835f2ee6b1d.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "ImmediatelyFast",
-            "name": "ImmediatelyFast",
-            "version": "1.6.15+1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Desempenho",
-            "tags": [
-                "desempenho",
-                "cliente"
-            ]
-        },
-        {
-            "id": "immersive_melodies",
-            "name": "Immersive Melodies",
-            "version": "0.8.5-1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/TaSmHw8V/0a6a64c671e15a657e18d623f2912a9b0a058809_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "ImmersiveEngineering",
-            "name": "Immersive Engineering",
-            "version": "1.21.1-12.4.2-194",
-            "modLogoUrl": "https://cdn.modrinth.com/data/tIm2nV03/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "InventoryProfilesNext",
-            "name": "Inventory Profiles Next",
-            "version": "1.21.1-2.2.5",
-            "modLogoUrl": "https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "ironfurnaces",
-            "name": "Iron Furnaces",
-            "version": "1.21.1-4.3.2",
-            "modLogoUrl": "https://cdn.modrinth.com/data/yPlaLxD1/8788274b9d09dba7bfc99b29d9d0a708ba5e4e74.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "Jade",
-            "name": "Jade 🔍",
-            "version": "1.21.1-15.10.6",
-            "modLogoUrl": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "jamlib",
-            "name": "JamLib",
-            "version": "1.3.6+1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/IYY9Siz8/7585f4d35b18467c2d0d9c496e3b7cd4919c413a_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "jei",
-            "name": "Just Enough Items (JEI)",
-            "version": "1.21.1-19.64.0.455",
-            "modLogoUrl": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "kotlinforforge",
-            "name": "Kotlin for Forge",
-            "version": "5.13.0-all",
-            "modLogoUrl": "https://cdn.modrinth.com/data/ordsPcFz/064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "letsdo_foundation",
-            "name": "[Let's Do] Foundation",
-            "version": "1.1.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/fUmGbGfK/2e4343b9fe9a44239b751a359693d2f244041194_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "letsdo_furniture",
-            "name": "[Let's Do] Furniture",
-            "version": "1.1.11",
-            "modLogoUrl": "https://cdn.modrinth.com/data/3JQDJrYW/57c9f45847d181586aa19f2b40dba3d756efe3c8_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "libIPN",
-            "name": "libIPN",
-            "version": "1.21.1-6.6.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência",
-                "cliente"
-            ]
-        },
-        {
-            "id": "lootr",
-            "name": "Lootr",
-            "version": "1.21.1-1.11.38.127",
-            "modLogoUrl": "https://cdn.modrinth.com/data/EltpO5cN/3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Armazenamento",
-            "tags": [
-                "armazenamento"
-            ]
-        },
-        {
-            "id": "mcw_mcwwindows",
-            "name": "Macaw's Windows",
-            "version": "2.4.2-mc1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/C7I0BCni/7eb5e7816f887154e69a4001bee5bcc143242b32_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "mezz_config",
-            "name": "Mezz Config",
-            "version": "1.21.1-0.7.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/7tEfOcA7/afd8afef2372805ff11f89425284129eebf87a1c_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "modernfix",
-            "name": "ModernFix",
-            "version": "5.28.0-mc1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/nmDcB62a/2af94de5e08ae54567ee86b968fc7ce076d9fee5_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "desempenho"
-            ]
-        },
-        {
-            "id": "moonlight",
-            "name": "Moonlight Lib",
-            "version": "1.21.1-3.8.5",
-            "modLogoUrl": "https://cdn.modrinth.com/data/twkfQtEc/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "MouseTweaks",
-            "name": "Mouse Tweaks",
-            "version": "mc1.21-2.26.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "NaturesCompass",
-            "name": "Nature's Compass",
-            "version": "1.21.1-3.4.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Exploração",
-            "tags": [
-                "exploração"
-            ]
-        },
-        {
-            "id": "notenoughanimations",
-            "name": "Not Enough Animations",
-            "version": "1.12.7-mc1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/MPCX6s5C/b97fd5f7a893165052408b747286d6eb38d57abb_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "OctoLib",
-            "name": "OctoLib",
-            "version": "0.6.3.3-1.21",
-            "modLogoUrl": "https://cdn.modrinth.com/data/RH2KUdKJ/a4043436fa16d40de4faa032b08e0879b8397259_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "pipez",
-            "name": "Pipez",
-            "version": "1.21.1-1.2.31",
-            "modLogoUrl": "https://cdn.modrinth.com/data/iRmWy6ga/be55098fe4886146924fd873e88169c10bf47051.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "polymorph",
-            "name": "Polymorph",
-            "version": "1.1.0+1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "Quark",
-            "name": "Quark",
-            "version": "4.1-489",
-            "modLogoUrl": "https://cdn.modrinth.com/data/qnQsVE2z/aef2119751d026421b9e9dc83d4470eec9f91a16_96.webp",
-            "dependencies": [
-                "Zeta"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "rarcompat",
-            "name": "RAR Compat",
-            "version": "1.21-0.9.7",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1648/71/639052069230689782.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "relics",
-            "name": "Relics",
-            "version": "1.21.1-0.10.7.8",
-            "modLogoUrl": "https://cdn.modrinth.com/data/OCJRPujW/abd5b9d7ed74ec3260e5807cfa1e9c7e28285450.gif",
-            "dependencies": null,
-            "addons": [],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "rightclickharvest",
-            "name": "Right Click Harvest",
-            "version": "4.7.2-1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/RWrgTm1s/b3e1ac0397f2ece28106bb87f075ab4e878b0d46_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "saturn",
-            "name": "Saturn",
-            "version": "mc1.21.1-0.1.5",
-            "modLogoUrl": "https://cdn.modrinth.com/data/2eT495vq/e031d27b5a54e4a48c014f38407a8cca43f7d6f7_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "desempenho"
-            ]
-        },
-        {
-            "id": "Searchables",
-            "name": "Searchables",
-            "version": "1.21.1-1.0.2",
-            "modLogoUrl": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "sodiumdynamiclights",
-            "name": "Sodium Dynamic Lights",
-            "version": "1.0.10-1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/PxQSWIcD/a5ab5515213391934e18baaf487c87e4b24ebfa3_96.webp",
-            "dependencies": [
-                "sodium"
-            ],
-            "addons": [],
-            "environment": "client_only",
-            "category": "Desempenho",
-            "tags": [
-                "desempenho",
-                "cliente"
-            ]
-        },
-        {
-            "id": "sodium",
-            "name": "Sodium",
-            "version": "0.8.13+mc1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
-            "dependencies": null,
-            "addons": [
-                "sodiumdynamiclights"
-            ],
-            "environment": "client_only",
-            "category": "Desempenho",
-            "tags": [
-                "desempenho",
-                "cliente"
-            ]
-        },
-        {
-            "id": "sophisticatedbackpacks",
-            "name": "Sophisticated Backpacks",
-            "version": "1.21.1-3.26.23.2263",
-            "modLogoUrl": "https://cdn.modrinth.com/data/TyCTlI4b/e31c7e2f8769d317339e25b2a8d1b40fbf312729_96.webp",
-            "dependencies": [
-                "sophisticatedcore"
-            ],
-            "addons": [],
-            "category": "Armazenamento",
-            "tags": [
-                "armazenamento"
-            ]
-        },
-        {
-            "id": "sophisticatedcore",
-            "name": "Sophisticated Core",
-            "version": "1.21.1-1.5.44.2506",
-            "modLogoUrl": "https://cdn.modrinth.com/data/nmoqTijg/83f980596761b59f5c3e4e4d2c90d031d9d69ff6.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "sophisticatedstorage",
-            "name": "Sophisticated Storage",
-            "version": "1.21.1-1.6.24.2256",
-            "modLogoUrl": "https://cdn.modrinth.com/data/hMlaZH8f/8c041db5cf8062e7471d5e239836c8b807853def_96.webp",
-            "dependencies": [
-                "sophisticatedcore"
-            ],
-            "addons": [],
-            "category": "Armazenamento",
-            "tags": [
-                "armazenamento"
-            ]
-        },
-        {
-            "id": "StorageDrawers",
-            "name": "Storage Drawers",
-            "version": "1.21.1-13.11.4",
-            "modLogoUrl": "https://cdn.modrinth.com/data/guitPqEi/58b4229c52876eff66c9f98a5d2a1e9b9f648501.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Armazenamento",
-            "tags": [
-                "armazenamento"
-            ]
-        },
-        {
-            "id": "supplementaries",
-            "name": "Supplementaries",
-            "version": "1.21.1-4.1.4",
-            "modLogoUrl": "https://cdn.modrinth.com/data/fFEIiSDQ/e9f5f66fa3b67e54acb91258a1428d68311c58bc_96.webp",
-            "dependencies": [
-                "moonlight"
-            ],
-            "addons": [
-                "amendments"
-            ],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "toms_storage",
-            "name": "Tom's Simple Storage Mod",
-            "version": "1.21-2.4.2",
-            "modLogoUrl": "https://cdn.modrinth.com/data/XZNI4Cpy/1949d7adbf962ac86912608edfb93fa5342bffd6_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Armazenamento",
-            "tags": [
-                "armazenamento"
-            ]
-        },
-        {
-            "id": "torchmaster",
-            "name": "Torchmaster",
-            "version": "1.21.1-21.1.13",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Tl8ESrhX/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "transparent",
-            "name": "Transparent",
-            "version": "21.1.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/zp4jb9oQ/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "environment": "client_only",
-            "category": "Desempenho",
-            "tags": [
-                "desempenho",
-                "cliente"
-            ]
-        },
-        {
-            "id": "voicechat",
-            "name": "Simple Voice Chat",
-            "version": "1.21.1-2.6.22",
-            "modLogoUrl": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "watut",
-            "name": "What Are They Up To (WATUT)",
-            "version": "1.21.0-1.2.7",
-            "modLogoUrl": "https://cdn.modrinth.com/data/AtB5mHky/f0809106cc4633fb64323664664280f860b080a4_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "waystones",
-            "name": "Waystones",
-            "version": "1.21.1-21.1.47",
-            "modLogoUrl": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "wits",
-            "name": "WITS (What Is This Structure?)",
-            "version": "1.3.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/AVo2esap/80264cbdd911307064a8fcd594488e50f9f874cf.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "Zeta",
-            "name": "Zeta",
-            "version": "1.1-41",
-            "modLogoUrl": "https://cdn.modrinth.com/data/MVARlG2f/d09aff2a1c134defab38a19db7c7431df8173a14_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "aeroworks",
-            "name": "CC-Aeroworks",
-            "version": "1.5.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/YJqoniYI/fe0c6c808db9dbb53b3438a2ff4cd2a06fcb16ae_96.webp",
-            "dependencies": [
-                "create_aeronautics"
-            ],
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "athena",
-            "name": "Athena",
-            "version": "1.21.1-4.0.6",
-            "modLogoUrl": "https://cdn.modrinth.com/data/b1ZV3DIJ/3dec7dd828894a4c5c6d98eaf960e9a418647b55_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "BrandonsCore",
-            "name": "Brandon's Core",
-            "version": "1.21.1-3.2.1.309",
-            "modLogoUrl": "https://cdn.modrinth.com/data/iFDWVIFV/88eadeb39915da8aa1afdb8fbe707b3b0fc727eb_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "CodeChickenLib",
-            "name": "CodeChickenLib",
-            "version": "1.21.1-4.6.1.529",
-            "modLogoUrl": "https://cdn.modrinth.com/data/oANLGIut/db0e871aef9a2ca39abe8233735b2de0e08de31b_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "compass_to_map_journeymap",
-            "name": "Compass to Map (JourneyMap)",
-            "version": "2.1.1",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1798/683/639139057392933100.png",
-            "dependencies": [
-                "journeymap"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "copycats",
-            "name": "Create: Copycats+",
-            "version": "3.0.11-mc.1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/UT2M39wf/17960b56556c644249686a22172eda0924f8bbe0_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "create_simulated_additions",
-            "name": "Create: Simulated Additions",
-            "version": "0.2.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/rlv7S1aF/c3b4397ee6260b5e3d590055e8d9abb13476586d_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "createaddition",
-            "name": "Create Crafts & Additions",
-            "version": "1.7.2",
-            "modLogoUrl": "https://cdn.modrinth.com/data/kU1G12Nn/d8d1ec226747a800ba175f70ad00a80f37047cb6_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "create_aeronautics",
-            "name": "Create: Aeronautics",
-            "version": "1.21.1-1.3.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/oWaK0Q19/f66b5589924884ffd81acb27f3ccb775867a962e_96.webp",
-            "dependencies": [
-                "create",
-                "sable"
-            ],
-            "addons": [
-                "aeroworks"
-            ],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "createbetterfps",
-            "name": "Create: Better FPS",
-            "version": "1.21.1-1.1.5",
-            "modLogoUrl": "https://cdn.modrinth.com/data/lMYIHZNH/4f72dc6090f7cc20ebe314103151f86101bf4691_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "desempenho"
-            ]
-        },
-        {
-            "id": "createdeco",
-            "name": "Create Deco",
-            "version": "2.1.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/sMvUb4Rb/b60e1330b10bd1d7b1f2c0b7337a25f73b0eb555_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "create_stuff_additions",
-            "name": "Create Stuff & Additions",
-            "version": "1.21.1-v2.1.4b",
-            "modLogoUrl": "https://cdn.modrinth.com/data/aq9qUUQG/5bdb5c6598670bae17d6295757066d43c7364d61_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "Cucumber",
-            "name": "Cucumber Library",
-            "version": "1.21.1-8.0.16",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Rw1NrDzF/5e40444e9a7f1ddd64112b134b7abd833d30ee7d_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "derenderpatcher",
-            "name": "De-Render Patcher",
-            "version": "2.0.0",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1518/228/638985932067054866.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "desempenho"
-            ]
-        },
-        {
-            "id": "ftb_chunks",
-            "name": "FTB Chunks",
-            "version": "2101.1.24",
-            "modLogoUrl": "https://cdn.modrinth.com/data/aDOJNNsW/ebd97f2aacf72ab9c9707e142822a00f638b9006_96.webp",
-            "dependencies": [
-                "ftb_library",
-                "ftb_teams"
-            ],
-            "addons": [],
-            "category": "Administração",
-            "tags": [
-                "servidor",
-                "administração"
-            ]
-        },
-        {
-            "id": "ftb_library",
-            "name": "FTB Library",
-            "version": "2101.1.40",
-            "modLogoUrl": "https://cdn.modrinth.com/data/UNCI38gZ/95448435cb869e121d8f3db5bf42519f03dd7dcd_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "ftb_teams",
-            "name": "FTB Teams",
-            "version": "2101.1.12",
-            "modLogoUrl": "https://cdn.modrinth.com/data/WFWJ2H8D/cb4762214cc9dd5c97c6ad2f41790e629d0fb1af_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "fzzy_config",
-            "name": "Fzzy Config",
-            "version": "0.7.7+fix1+1.21",
-            "modLogoUrl": "https://cdn.modrinth.com/data/hYykXjDp/11f469b1bf1f201a95c2e3ddc09ca47d85c3ed53.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "geckolib",
-            "name": "GeckoLib",
-            "version": "1.21.1-4.9.6",
-            "modLogoUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "GeOre",
-            "name": "GeOre",
-            "version": "1.21.1-6.2.2",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Xw6zG9hl/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Geração de mundo",
-            "tags": [
-                "geração de mundo"
-            ]
-        },
-        {
-            "id": "guideme",
-            "name": "GuideME",
-            "version": "21.1.22",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Ck4E7v7R/04e8cbe7daff69feb20bf114074475001d9c7be5.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "hourglass",
-            "name": "Hourglass",
-            "version": "1.21-1.3.0.0-beta1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/x6hwPhB5/b39a7e8fe7f236bb27fdc543be8650ed82772dd0_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "irons_lib",
-            "name": "Iron's Lib",
-            "version": "1.21.1-2.4.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/9nfaJPtX/0141eb545faba9513512f751fd48d426b407a8ea_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "irons_recipe_additions",
-            "name": "Iron's Spellbooks: Recipe Additions",
-            "version": "1.7",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1484/392/638964767444814488.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "journeymap",
-            "name": "JourneyMap",
-            "version": "1.21.1-6.0.10",
-            "modLogoUrl": "https://cdn.modrinth.com/data/lfHFW1mp/a1c571a21a88f6fa59eab67829f216f65ab393ee_96.webp",
-            "dependencies": null,
-            "addons": [
-                "compass_to_map_journeymap"
-            ],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "MekanismGenerators",
-            "name": "Mekanism Generators",
-            "version": "1.21.1-10.7.19.85",
-            "modLogoUrl": "https://cdn.modrinth.com/data/OFVYKsAk/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
-            "dependencies": [
-                "Meka"
-            ],
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "MekanismTools",
-            "name": "Mekanism Tools",
-            "version": "1.21.1-10.7.19.85",
-            "modLogoUrl": "https://cdn.modrinth.com/data/tqQpq1lt/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
-            "dependencies": [
-                "Meka"
-            ],
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "mekmm",
-            "name": "MekMM",
-            "version": "1.21.1-1.4.2",
-            "modLogoUrl": "",
-            "dependencies": [
-                "Meka"
-            ],
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "MysticalAgradditions",
-            "name": "Mystical Agradditions",
-            "version": "1.21.1-8.0.15",
-            "modLogoUrl": "https://cdn.modrinth.com/data/pl0jGXIx/f01fcb2bf148c812e0c53606b35229766b1a930e_96.webp",
-            "dependencies": [
-                "Mystc_Agri",
-                "Cucumber"
-            ],
-            "addons": [],
-            "category": "Agricultura",
-            "tags": [
-                "agricultura",
-                "comida"
-            ]
-        },
-        {
-            "id": "oritech",
-            "name": "Oritech",
-            "version": "1.2.14",
-            "modLogoUrl": "https://cdn.modrinth.com/data/4sYI62kA/e032cbed64099e56c1d005ab7717325247b81f07_96.webp",
-            "dependencies": null,
-            "addons": [
-                "oritechthings"
-            ],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "oritechthings",
-            "name": "Oritech Things",
-            "version": "0.0.48",
-            "modLogoUrl": "https://cdn.modrinth.com/data/C7tBAibK/94eea3f01436d670bc7252259202d51603e7ec70_96.webp",
-            "dependencies": [
-                "oritech"
-            ],
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "player_animation_lib",
-            "name": "Player Animator",
-            "version": "2.0.4+1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/IkQufrWh/2335a6eaa0276d10cf2e09e65cbaba4f03727ca3_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "powah",
-            "name": "Powah!",
-            "version": "6.2.10",
-            "modLogoUrl": "https://cdn.modrinth.com/data/KZO4S4DO/2105466943534568c3a1a837df50fd4f5f2e3e14_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "sable",
-            "name": "Sable",
-            "version": "1.21.1-2.0.6",
-            "modLogoUrl": "https://cdn.modrinth.com/data/T9PomCSv/8c0a8c64c9a5a8d446d0aa23d244cb9b52314a1d.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "SimplySwords",
-            "name": "Simply Swords",
-            "version": "1.70.2-1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/bK3Ubu9p/9d244d5a3b7a3a15ffa749d941fb6c40445afcdd_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "SimplyTooltips",
-            "name": "Simply Tooltips",
-            "version": "0.1.5",
-            "modLogoUrl": "https://cdn.modrinth.com/data/6avVoBVB/c040fc973fff175c90ebc4382ee29d86fec98884_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "Snad",
-            "name": "Snad",
-            "version": "21.1.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/z2LdIAgk/408fd68da183cba2e61c14479e653a94651c4432.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Agricultura",
-            "tags": [
-                "agricultura",
-                "comida"
-            ]
-        },
-        {
-            "id": "tiabcurio",
-            "name": "TIAB Curio",
-            "version": "1.21.1-3.0.1",
-            "modLogoUrl": "",
-            "dependencies": [
-                "tiab"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "tiab",
-            "name": "Time Is a Bottle",
-            "version": "6.5.4",
-            "modLogoUrl": "https://cdn.modrinth.com/data/iheu8Wdl/440f76c12781b0fdfbc700f2df93812df895269b_96.webp",
-            "dependencies": null,
-            "addons": [
-                "tiabcurio"
-            ],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "betteradvancedtooltips",
-            "name": "Better Advanced Tooltips",
-            "version": "2101.1.0-build.5",
-            "modLogoUrl": "https://cdn.modrinth.com/data/iHLDc0eo/c9d197ad33e03f6aea3bcb566f885f24193141a0_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "blockui",
-            "name": "BlockUI",
-            "version": "1.0.209-1.21.1",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/428/499/637661837198057505.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "Clumps",
-            "name": "Clumps",
-            "version": "1.21.1-19.0.0.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "desempenho"
-            ]
-        },
-        {
-            "id": "cozyapartments",
-            "name": "Cozy Apartments",
-            "version": "1.21.1-v1.2",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1723/142/639096275929397890.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Decoração",
-            "tags": [
-                "decoração"
-            ]
-        },
-        {
-            "id": "domum_ornamentum",
-            "name": "Domum Ornamentum",
-            "version": "1.0.231-main",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1595/54/639031310482594840.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Construção",
-            "tags": [
-                "construção",
-                "decoração"
-            ]
-        },
-        {
-            "id": "euru",
-            "name": "Extra Utilities: Reutilized",
-            "version": "0.2.0-PR_3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/i1MxpIEW/fe993c822fc7e191a62af577a35086dbeac69719.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "FluxNetworks",
-            "name": "Flux Networks",
-            "version": "1.21.1-8.0.0",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/46/154/64/64/636051356428336066.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "ImmersiveVehicles",
-            "name": "Immersive Vehicles (MTS)",
-            "version": "1.21.1-24.0.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/sxgM8KDu/e14e8b90e113534b5b03f6a4b365b232b43115c1_96.webp",
-            "dependencies": null,
-            "addons": [
-                "mts_official_pack",
-                "OAmP",
-                "mtscollisionvehicledamage"
-            ],
-            "category": "Veículos",
-            "tags": [
-                "veículos",
-                "transporte"
-            ]
-        },
-        {
-            "id": "mtscollisionvehicledamage",
-            "name": "MTS Collision Vehicle Damage",
-            "version": "1.0.1",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/2043/338/639248418351772537.png",
-            "dependencies": [
-                "ImmersiveVehicles"
-            ],
-            "addons": [],
-            "category": "Veículos",
-            "tags": [
-                "veículos",
-                "transporte"
-            ]
-        },
-        {
-            "id": "mts_official_pack",
-            "name": "MTS Official Pack",
-            "version": "1.21.1-V29",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1719/41/639093081023720973.gif",
-            "dependencies": [
-                "ImmersiveVehicles"
-            ],
-            "addons": [],
-            "category": "Veículos",
-            "tags": [
-                "veículos",
-                "transporte"
-            ]
-        },
-        {
-            "id": "kubejs_create",
-            "name": "KubeJS Create",
-            "version": "2101.3.1-build.18",
-            "modLogoUrl": "https://cdn.modrinth.com/data/T38eAZQC/a64dad7d028d11258640b48798614759ae1fb2a4_96.webp",
-            "dependencies": [
-                "kubejs",
-                "create"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "kubejs",
-            "name": "KubeJS",
-            "version": "2101.7.2-build.381",
-            "modLogoUrl": "https://cdn.modrinth.com/data/umyGl7zF/ced768ee05e293837a24eacf00838061e02964a0_96.webp",
-            "dependencies": [
-                "rhino"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "kubejsprojecte",
-            "name": "KubeJS ProjectE",
-            "version": "1.3.3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/dUZu68KJ/67f29a6b0f2a04ab4fcb5b945cb3deb458bece59_96.webp",
-            "dependencies": [
-                "kubejs",
-                "projectE"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "minecolonies",
-            "name": "MineColonies",
-            "version": "1.1.1420-1.21.1",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1002/864/256/256/638523273354418238.png",
-            "dependencies": [
-                "structurize",
-                "blockui",
-                "domum_ornamentum",
-                "multipiston"
-            ],
-            "addons": [
-                "smallcolonies",
-                "towntalk"
-            ],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "multipiston",
-            "name": "Multi-Piston",
-            "version": "1.2.58-1.21.1",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1992/886/639226860193572754.jpg",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "OAmP",
-            "name": "IV - Official Automobile Pack (OAmP)",
-            "version": "1.21.1-V3",
-            "modLogoUrl": "https://cdn.modrinth.com/data/OP76SB7W/7a54343f183fd65069ad268774aac1ab62d31766_96.webp",
-            "dependencies": [
-                "ImmersiveVehicles",
-                "mts_official_pack"
-            ],
-            "addons": [],
-            "category": "Veículos",
-            "tags": [
-                "veículos",
-                "transporte"
-            ]
-        },
-        {
-            "id": "projectE",
-            "name": "ProjectE",
-            "version": "1.21.1-PE1.1.0",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/14/116/64/64/635585771940921304.png",
-            "dependencies": null,
-            "addons": [
-                "kubejsprojecte"
-            ],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "Rampart",
-            "name": "Rampart",
-            "version": "1.1.0+1.21.1",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1199/99/638775549681528073.jpg",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "Rats",
-            "name": "Rats",
-            "version": "8.1.3.9-1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/USfcIkVh/4129d58c6e15826cb03928cafac317cf737c2c47_96.webp",
-            "dependencies": [
-                "bookshelf"
-            ],
-            "addons": [],
-            "category": "Combate",
-            "tags": [
-                "combate"
-            ]
-        },
-        {
-            "id": "rhino",
-            "name": "Rhino",
-            "version": "2101.2.7-build.85",
-            "modLogoUrl": "https://cdn.modrinth.com/data/sk9knFPE/fd4ab05472a7e28fbd62054e5640ef61308cc4a6_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "sgjourney",
-            "name": "Stargate Journey",
-            "version": "1.21.1-0.6.55",
-            "modLogoUrl": "https://cdn.modrinth.com/data/qlc8dxM6/5bf11aa38de0c0836b6713911657e06b58a4b376_96.webp",
-            "dependencies": [
-                "geckolib"
-            ],
-            "addons": [],
-            "category": "Exploração",
-            "tags": [
-                "exploração"
-            ]
-        },
-        {
-            "id": "smallcolonies",
-            "name": "SmallColonies",
-            "version": "1.21.1-v1.8",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/1243/112/638812841223109018.png",
-            "dependencies": [
-                "minecolonies"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "structurize",
-            "name": "Structurize",
-            "version": "1.0.840-1.21.1",
-            "modLogoUrl": "https://cdn.modrinth.com/data/Wd844r7Q/icon.png",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "sfm",
-            "name": "Super Factory Manager (SFM)",
-            "version": "MC1.21.1-4.34.0",
-            "modLogoUrl": "https://cdn.modrinth.com/data/cYQ7WdVe/b4929746b3300946b50504ed9f62e2e30d6964dc_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "tecnologia",
-                "máquinas"
-            ]
-        },
-        {
-            "id": "towntalk",
-            "name": "TownTalk",
-            "version": "1.2.0",
-            "modLogoUrl": "https://media.forgecdn.net/avatars/862/543/638271112823359130.png",
-            "dependencies": [
-                "minecolonies"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "Vampirism",
-            "name": "Vampirism",
-            "version": "1.21-1.10.13",
-            "modLogoUrl": "https://cdn.modrinth.com/data/jVZ0F1wn/icon.png",
-            "dependencies": null,
-            "addons": [
-                "Werewolves"
-            ],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "Werewolves",
-            "name": "Werewolves",
-            "version": "1.21-2.0.3.4",
-            "modLogoUrl": "https://cdn.modrinth.com/data/3ElBohKg/icon.png",
-            "dependencies": [
-                "Vampirism"
-            ],
-            "addons": [],
-            "category": "Magia",
-            "tags": [
-                "magia"
-            ]
-        },
-        {
-            "id": "cloth_config",
-            "name": "Cloth Config API",
-            "version": "15.0.140",
-            "modLogoUrl": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "customplayermodels",
-            "name": "Customizable Player Models",
-            "version": "1.21-0.6.27a",
-            "modLogoUrl": "",
-            "dependencies": null,
-            "addons": [],
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "data_anchor",
-            "name": "Data Anchor",
-            "version": "1.21.1-2.0.0.18",
-            "modLogoUrl": "",
-            "dependencies": null,
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "utilidade"
-            ]
-        },
-        {
-            "id": "iris",
-            "name": "Iris Shaders",
-            "version": "1.8.14-beta.1+mc1.21.1",
-            "modLogoUrl": "",
-            "dependencies": [
-                "sodium"
-            ],
-            "addons": [],
-            "environment": "client_only",
-            "category": "Cliente",
-            "tags": [
-                "cliente",
-                "interface"
-            ]
-        },
-        {
-            "id": "midnightlib",
-            "name": "MidnightLib",
-            "version": "1.10.0+1.21.1",
-            "modLogoUrl": "",
-            "dependencies": null,
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "via_romana",
-            "name": "Via Romana",
-            "version": "2.2.3+1.21.1-neoforge",
-            "dependencies": [
-                "midnightlib"
-            ],
-            "modLogoUrl": "",
-            "addons": [],
-            "category": "Exploração",
-            "tags": [
-                "exploração"
-            ]
-        },
-        {
-            "id": "bettersearch",
-            "name": "Better Search",
-            "version": "1.6.4",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "busca",
-                "interface"
-            ]
-        },
-        {
-            "id": "bookshelf",
-            "name": "Bookshelf",
-            "version": "21.1.81",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "cashessentials",
-            "name": "Cash Essentials",
-            "version": "1.0-SNAPSHOT",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Administração",
-            "tags": [
-                "servidor",
-                "economia"
-            ]
-        },
-        {
-            "id": "crashassistant",
-            "name": "Crash Assistant",
-            "version": "1.11.12",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "diagnóstico",
-                "cliente"
-            ]
-        },
-        {
-            "id": "crashutilities",
-            "name": "Crash Utilities",
-            "version": "9.0.4",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "diagnóstico"
-            ]
-        },
-        {
-            "id": "cupboard",
-            "name": "Cupboard",
-            "version": "4.2",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "emotecraft",
-            "name": "Emotecraft",
-            "version": "2.4.12",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [
-                "emotecraft_borrow_their_emote"
-            ],
-            "category": "Utilidade",
-            "tags": [
-                "emotes",
-                "social",
-                "multiplayer"
-            ]
-        },
-        {
-            "id": "emotecraft_borrow_their_emote",
-            "name": "Emotecraft: Borrow Their Emote",
-            "version": "1.0.2",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "emotes",
-                "social"
-            ]
-        },
-        {
-            "id": "fdbosses",
-            "name": "Farmer's Delight: Bosses",
-            "version": "3.2",
-            "modLogoUrl": "",
-            "dependencies": [
-                "FarmersDelight",
-                "fdlib"
-            ],
-            "addons": [],
-            "category": "Combate",
-            "tags": [
-                "Farmer's Delight",
-                "chefes"
-            ]
-        },
-        {
-            "id": "fdlib",
-            "name": "FDLib",
-            "version": "1.0.9",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "Farmer's Delight"
-            ]
-        },
-        {
-            "id": "idas",
-            "name": "Integrated Dungeons and Structures",
-            "version": "1.14.0",
-            "modLogoUrl": "",
-            "dependencies": [
-                "integrated_api"
-            ],
-            "addons": [],
-            "category": "Exploração",
-            "tags": [
-                "estruturas",
-                "geração de mundo"
-            ]
-        },
-        {
-            "id": "imm",
-            "name": "Integrated Mowzie's Mobs",
-            "version": "1.3.2-1.21.1",
-            "modLogoUrl": "",
-            "dependencies": [
-                "mowziesmobs",
-                "integrated_api"
-            ],
-            "addons": [],
-            "category": "Exploração",
-            "tags": [
-                "estruturas",
-                "aventura",
-                "geração de mundo"
-            ]
-        },
-        {
-            "id": "incontrol",
-            "name": "In Control!",
-            "version": "10.3.1",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Administração",
-            "tags": [
-                "configuração",
-                "mobs",
-                "servidor"
-            ]
-        },
-        {
-            "id": "integrated_api",
-            "name": "Integrated API",
-            "version": "1.10.0",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "integrated_cataclysm",
-            "name": "Integrated Cataclysm",
-            "version": "1.0.6",
-            "modLogoUrl": "",
-            "dependencies": [
-                "integrated_api",
-                "cataclysm"
-            ],
-            "addons": [],
-            "category": "Exploração",
-            "tags": [
-                "Cataclysm",
-                "estruturas"
-            ]
-        },
-        {
-            "id": "integrated_patches",
-            "name": "Integrated Patches",
-            "version": "1.3.0",
-            "modLogoUrl": "",
-            "dependencies": [
-                "integrated_api"
-            ],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "compatibilidade"
-            ]
-        },
-        {
-            "id": "integrated_stronghold",
-            "name": "Integrated Stronghold",
-            "version": "1.2.0",
-            "modLogoUrl": "",
-            "dependencies": [
-                "integrated_api"
-            ],
-            "addons": [],
-            "category": "Exploração",
-            "tags": [
-                "estruturas",
-                "geração de mundo"
-            ]
-        },
-        {
-            "id": "lionfishapi",
-            "name": "Lionfish API",
-            "version": "3.1",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "lodestone",
-            "name": "Lodestone",
-            "version": "1.8.2",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "malum",
-            "name": "Malum",
-            "version": "1.8.2",
-            "modLogoUrl": "",
-            "dependencies": [
-                "lodestone",
-                "moonlight"
-            ],
-            "addons": [
-                "malumarma"
-            ],
-            "category": "Magia",
-            "tags": [
-                "magia",
-                "exploração"
-            ]
-        },
-        {
-            "id": "malumarma",
-            "name": "Malum: Armor",
-            "version": "1.0.5",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Magia",
-            "tags": [
-                "addon",
-                "armaduras"
-            ]
-        },
-        {
-            "id": "maxhealthfix",
-            "name": "Max Health Fix",
-            "version": "21.1.4",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "correção",
-                "vida"
-            ]
-        },
-        {
-            "id": "mossylib",
-            "name": "MossyLib",
-            "version": "2.0.0",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "mowziesmobs",
-            "name": "Mowzie's Mobs",
-            "version": "1.8.2",
-            "modLogoUrl": "",
-            "dependencies": [
-                "geckolib",
-                "lionfishapi"
-            ],
-            "addons": [
-                "imm"
-            ],
-            "category": "Combate",
-            "tags": [
-                "criaturas",
-                "chefes"
-            ]
-        },
-        {
-            "id": "multiplayerbosses",
-            "name": "Multiplayer Bosses",
-            "version": "1.0.0",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Combate",
-            "tags": [
-                "chefes",
-                "multiplayer"
-            ]
-        },
-        {
-            "id": "prickle",
-            "name": "Prickle",
-            "version": "21.1.11",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "biblioteca",
-                "dependência"
-            ]
-        },
-        {
-            "id": "smoothchunk",
-            "name": "Smooth Chunk",
-            "version": "4.4",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Desempenho",
-            "tags": [
-                "servidor",
-                "chunks"
-            ]
-        },
-        {
-            "id": "spark",
-            "name": "spark",
-            "version": "1.10.124",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Administração",
-            "tags": [
-                "diagnóstico",
-                "desempenho",
-                "servidor"
-            ]
-        },
-        {
-            "id": "wayward_attributes",
-            "name": "Wayward Attributes",
-            "version": "1.1.1",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Biblioteca",
-            "tags": [
-                "atributos",
-                "dependência"
-            ]
-        },
-        {
-            "id": "cataclysm",
-            "name": "L_Ender's Cataclysm",
-            "version": "1.21.1-3.33",
-            "modLogoUrl": "",
-            "dependencies": [
-                "lionfishapi"
-            ],
-            "addons": [
-                "integrated_cataclysm"
-            ],
-            "category": "Combate",
-            "tags": [
-                "chefes",
-                "aventura",
-                "criaturas"
-            ]
-        },
-        {
-            "id": "ExtremeSoundMuffler",
-            "name": "Extreme Sound Muffler",
-            "version": "3.57",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Utilidade",
-            "tags": [
-                "áudio",
-                "sons"
-            ]
-        },
-        {
-            "id": "mob_grinding_utils",
-            "name": "Mob Grinding Utils",
-            "version": "1.1.10+mc1.21.1",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Tecnologia",
-            "tags": [
-                "mobs",
-                "automação",
-                "farm"
-            ]
-        },
-        {
-            "id": "Re-Avaritia",
-            "name": "Re-Avaritia",
-            "version": "1.4.4-release",
-            "modLogoUrl": "",
-            "dependencies": [],
-            "addons": [],
-            "category": "Combate",
-            "tags": [
-                "Avaritia",
-                "endgame",
-                "crafting"
-            ]
-        }
-    ]
+  "mods": [
+    {
+      "id": "Iron_Spells",
+      "name": "Iron's Spells 'n Spellbooks",
+      "version": "3.16.4",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/871/265/64/64/638288661913483053.png",
+      "dependencies": ["irons_lib", "geckolib"],
+      "addons": ["irons_recipe_additions"],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "Draconic",
+      "name": "Draconic Evolution",
+      "version": "1.21.1-3.1.4.633",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1494/883/256/256/638971148228275878.png",
+      "dependencies": ["BrandonsCore"],
+      "addons": ["BrandonsCore"],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "Mystc_Agri",
+      "name": "Mystical Agriculture",
+      "version": "8.0.29",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/930/447/64/64/638403276234356700.png",
+      "dependencies": ["Cucumber"],
+      "addons": ["MysticalAgradditions"],
+      "category": "Agricultura",
+      "tags": ["agricultura", "comida"]
+    },
+    {
+      "id": "Mahou",
+      "name": "Mahou Tsukai",
+      "version": "1.36.31",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/226/708/64/64/637046797172980934.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "Meka",
+      "name": "Mekanism",
+      "version": "1.21.1-10.7.19.85",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/492/672/64/64/637801316302309362.png",
+      "dependencies": null,
+      "addons": ["MekanismGenerators", "MekanismTools", "mekmm"],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "create",
+      "name": "Create",
+      "version": "6.0.10",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1065/184/256/256/638598725500886388.png",
+      "dependencies": null,
+      "addons": [
+        "copycats",
+        "create_simulated_additions",
+        "createaddition",
+        "create_aeronautics",
+        "createdeco",
+        "create_stuff_additions"
+      ],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "alltheores",
+      "name": "All The Ores",
+      "version": "3.2.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/NAludpU5/7c45b1c5b868bcb318d640ede6227446fa0035a1_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Geração de mundo",
+      "tags": ["geração de mundo"]
+    },
+    {
+      "id": "amendments",
+      "name": "Amendments",
+      "version": "1.21-2.3.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/6iTJugQR/46e156f1c798bfc3c18bd2a55567af1086674f02_96.webp",
+      "dependencies": ["moonlight"],
+      "addons": [],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "another_furniture",
+      "name": "Another Furniture",
+      "version": "4.0.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/ulloLmqG/6cdf97184b145e086291c27c0ef933c512e01f08_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "appleskin",
+      "name": "AppleSkin",
+      "version": "mc1.21-3.0.9",
+      "modLogoUrl": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "architectury",
+      "name": "Architectury API",
+      "version": "13.0.12",
+      "modLogoUrl": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "artifacts",
+      "name": "Artifacts",
+      "version": "13.2.5",
+      "modLogoUrl": "https://cdn.modrinth.com/data/P0Mu4wcQ/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "ash_api",
+      "name": "Ash API",
+      "version": "21.1.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Q8xUICr6/c93f0bf8ae25d396079745ecc4f377706ef84533.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "baguettelib",
+      "name": "BaguetteLib",
+      "version": "1.21.1-2.0.7",
+      "modLogoUrl": "https://cdn.modrinth.com/data/OfKzpbRU/d007c3afd229b8e796f41174ceacd7c8f0f436cc_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "balm",
+      "name": "Balm",
+      "version": "1.21.1-21.0.67",
+      "modLogoUrl": "https://cdn.modrinth.com/data/MBAkmtvl/285b7bcfd6e525c043e640b08f3efc0cde90f7dd_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "BuildersDelight",
+      "name": "Builder's Delight",
+      "version": "1.21.1-v.1.4.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/CAASGC7r/eb6bdee7ec73680f0df2ff12824321955738cf8b.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "camera",
+      "name": "Camera Mod",
+      "version": "1.21.1-1.0.22",
+      "modLogoUrl": "https://cdn.modrinth.com/data/oiuNWinn/c91b7ba8721da7f1d4676d420e622a19443a425b.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "carryon",
+      "name": "Carry On",
+      "version": "1.21.1-2.2.6.13",
+      "modLogoUrl": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "Chunky",
+      "name": "Chunky",
+      "version": "1.4.23",
+      "modLogoUrl": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["desempenho"]
+    },
+    {
+      "id": "colossalchests",
+      "name": "Colossal Chests",
+      "version": "1.21.1-1.9.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/V8HM9qmm/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Armazenamento",
+      "tags": ["armazenamento"]
+    },
+    {
+      "id": "comforts",
+      "name": "Comforts",
+      "version": "9.0.5+1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "Controlling",
+      "name": "Controlling",
+      "version": "1.21.1-19.0.7",
+      "modLogoUrl": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "coroutil",
+      "name": "CoroUtil",
+      "version": "1.21.0-1.3.9",
+      "modLogoUrl": "https://cdn.modrinth.com/data/rLLJ1OZM/7c7b819ec62d311533db06f6674ce4ebeb867a9d_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "corpsecurioscompat",
+      "name": "Corpse x Curios API Compat",
+      "version": "1.21.1-4.2.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/pJGcKPh1/5e2a59a14b112aa7814260b71adb09617cc4e4bf_96.webp",
+      "dependencies": ["corpse", "curios"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "corpse",
+      "name": "Corpse",
+      "version": "1.21.1-1.1.22",
+      "modLogoUrl": "https://cdn.modrinth.com/data/WrpuIfhw/032925a79197e9e23be2c6a07d994b17e3363912.png",
+      "dependencies": null,
+      "addons": ["corpsecurioscompat", "cosmeticcorpsecompat"],
+      "category": "Combate",
+      "tags": ["combate"]
+    },
+    {
+      "id": "cosmeticarmorreworked",
+      "name": "Cosmetic Armor Reworked",
+      "version": "1.21.1-v1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/VrbUxhCI/e4bbd29637ca79b9e9bd58dee27f26f1d1764b6d_96.webp",
+      "dependencies": null,
+      "addons": ["cosmeticcorpsecompat"],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "cosmeticcorpsecompat",
+      "name": "Cosmetic Armor x Corpse Compat",
+      "version": "1.21.1-1.0.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/VrbUxhCI/e4bbd29637ca79b9e9bd58dee27f26f1d1764b6d_96.webp",
+      "dependencies": ["corpse", "cosmeticarmorreworked"],
+      "addons": [],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "crystalix",
+      "name": "Crystalix",
+      "version": "3.0.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/tnxhDX6A/99b3517aecae9b6d15bcedbdff6c46a759ab3aac_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "curios",
+      "name": "Curios API",
+      "version": "9.6.1-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png",
+      "dependencies": null,
+      "addons": ["corpsecurioscompat"],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "cyclopscore",
+      "name": "Cyclops Core",
+      "version": "1.21.1-1.30.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Z9DM0LJ4/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "DramaticDoors",
+      "name": "Dramatic Doors",
+      "version": "1.21.1-3.3.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/aQ7h7gal/8a00e145dbd34a075bf3c8cc5a0c8562474d6898_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "dummmmmmy",
+      "name": "MmmMmmMmmmmm (Target Dummy)",
+      "version": "1.21-2.1.2",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/437/76/637680107158799278.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Combate",
+      "tags": ["combate"]
+    },
+    {
+      "id": "dynamicsurroundings",
+      "name": "Dynamic Surroundings: Remastered",
+      "version": "1.21.1-0.4.9",
+      "modLogoUrl": "https://cdn.modrinth.com/data/4TSI7dRt/32645cba83aa040ff7d803ae97f7709251abaeb0_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "elevatorid",
+      "name": "Elevator Mod",
+      "version": "1.21.1-1.11.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/hi2dSXTu/8ed4be9e8cbef13f333a0c285468379824a83b5e_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "endrem",
+      "name": "End Remastered",
+      "version": "1.21.1-6.3.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/ZJTGwAND/c3ef9ecaecdf6ebe10623afbf60e25da211fe235_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Geração de mundo",
+      "tags": ["geração de mundo"]
+    },
+    {
+      "id": "entityculling",
+      "name": "Entity Culling",
+      "version": "1.12.2-mc1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Desempenho",
+      "tags": ["desempenho", "cliente"]
+    },
+    {
+      "id": "ExplorersCompass",
+      "name": "Explorer's Compass",
+      "version": "1.21.1-3.4.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/RV1qfVQ8/8f36254e98a4caa95684fcf4dbe72c2264c98cfc.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "FarmersDelight",
+      "name": "Farmer's Delight",
+      "version": "1.21.1-1.3.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Agricultura",
+      "tags": ["agricultura", "comida"]
+    },
+    {
+      "id": "ferritecore",
+      "name": "FerriteCore",
+      "version": "7.0.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["desempenho"]
+    },
+    {
+      "id": "FramedBlocks",
+      "name": "FramedBlocks",
+      "version": "10.6.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/wbgfS34j/9e1c5293570d9822e51b99a385e25835f2ee6b1d.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "ImmediatelyFast",
+      "name": "ImmediatelyFast",
+      "version": "1.6.15+1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Desempenho",
+      "tags": ["desempenho", "cliente"]
+    },
+    {
+      "id": "immersive_melodies",
+      "name": "Immersive Melodies",
+      "version": "0.8.5-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/TaSmHw8V/0a6a64c671e15a657e18d623f2912a9b0a058809_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "ImmersiveEngineering",
+      "name": "Immersive Engineering",
+      "version": "1.21.1-12.4.2-194",
+      "modLogoUrl": "https://cdn.modrinth.com/data/tIm2nV03/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "InventoryProfilesNext",
+      "name": "Inventory Profiles Next",
+      "version": "1.21.1-2.2.5",
+      "modLogoUrl": "https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "ironfurnaces",
+      "name": "Iron Furnaces",
+      "version": "1.21.1-4.3.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/yPlaLxD1/8788274b9d09dba7bfc99b29d9d0a708ba5e4e74.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "Jade",
+      "name": "Jade 🔍",
+      "version": "1.21.1-15.10.6",
+      "modLogoUrl": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "jamlib",
+      "name": "JamLib",
+      "version": "1.3.6+1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/IYY9Siz8/7585f4d35b18467c2d0d9c496e3b7cd4919c413a_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "jei",
+      "name": "Just Enough Items (JEI)",
+      "version": "1.21.1-19.64.0.455",
+      "modLogoUrl": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "kotlinforforge",
+      "name": "Kotlin for Forge",
+      "version": "5.13.0-all",
+      "modLogoUrl": "https://cdn.modrinth.com/data/ordsPcFz/064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "letsdo_foundation",
+      "name": "[Let's Do] Foundation",
+      "version": "1.1.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/fUmGbGfK/2e4343b9fe9a44239b751a359693d2f244041194_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "letsdo_furniture",
+      "name": "[Let's Do] Furniture",
+      "version": "1.1.11",
+      "modLogoUrl": "https://cdn.modrinth.com/data/3JQDJrYW/57c9f45847d181586aa19f2b40dba3d756efe3c8_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "libIPN",
+      "name": "libIPN",
+      "version": "1.21.1-6.6.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência", "cliente"]
+    },
+    {
+      "id": "lootr",
+      "name": "Lootr",
+      "version": "1.21.1-1.11.38.127",
+      "modLogoUrl": "https://cdn.modrinth.com/data/EltpO5cN/3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Armazenamento",
+      "tags": ["armazenamento"]
+    },
+    {
+      "id": "mcw_mcwwindows",
+      "name": "Macaw's Windows",
+      "version": "2.4.2-mc1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/C7I0BCni/7eb5e7816f887154e69a4001bee5bcc143242b32_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "mezz_config",
+      "name": "Mezz Config",
+      "version": "1.21.1-0.7.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/7tEfOcA7/afd8afef2372805ff11f89425284129eebf87a1c_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "modernfix",
+      "name": "ModernFix",
+      "version": "5.28.0-mc1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/nmDcB62a/2af94de5e08ae54567ee86b968fc7ce076d9fee5_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["desempenho"]
+    },
+    {
+      "id": "moonlight",
+      "name": "Moonlight Lib",
+      "version": "1.21.1-3.8.5",
+      "modLogoUrl": "https://cdn.modrinth.com/data/twkfQtEc/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "MouseTweaks",
+      "name": "Mouse Tweaks",
+      "version": "mc1.21-2.26.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "NaturesCompass",
+      "name": "Nature's Compass",
+      "version": "1.21.1-3.4.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Exploração",
+      "tags": ["exploração"]
+    },
+    {
+      "id": "notenoughanimations",
+      "name": "Not Enough Animations",
+      "version": "1.12.7-mc1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/MPCX6s5C/b97fd5f7a893165052408b747286d6eb38d57abb_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "OctoLib",
+      "name": "OctoLib",
+      "version": "0.6.3.3-1.21",
+      "modLogoUrl": "https://cdn.modrinth.com/data/RH2KUdKJ/a4043436fa16d40de4faa032b08e0879b8397259_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "pipez",
+      "name": "Pipez",
+      "version": "1.21.1-1.2.31",
+      "modLogoUrl": "https://cdn.modrinth.com/data/iRmWy6ga/be55098fe4886146924fd873e88169c10bf47051.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "polymorph",
+      "name": "Polymorph",
+      "version": "1.1.0+1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "Quark",
+      "name": "Quark",
+      "version": "4.1-489",
+      "modLogoUrl": "https://cdn.modrinth.com/data/qnQsVE2z/aef2119751d026421b9e9dc83d4470eec9f91a16_96.webp",
+      "dependencies": ["Zeta"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "rarcompat",
+      "name": "RAR Compat",
+      "version": "1.21-0.9.7",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1648/71/639052069230689782.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "relics",
+      "name": "Relics",
+      "version": "1.21.1-0.10.7.8",
+      "modLogoUrl": "https://cdn.modrinth.com/data/OCJRPujW/abd5b9d7ed74ec3260e5807cfa1e9c7e28285450.gif",
+      "dependencies": null,
+      "addons": [],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "rightclickharvest",
+      "name": "Right Click Harvest",
+      "version": "4.7.2-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/RWrgTm1s/b3e1ac0397f2ece28106bb87f075ab4e878b0d46_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "version": "mc1.21.1-0.1.5",
+      "modLogoUrl": "https://cdn.modrinth.com/data/2eT495vq/e031d27b5a54e4a48c014f38407a8cca43f7d6f7_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["desempenho"]
+    },
+    {
+      "id": "Searchables",
+      "name": "Searchables",
+      "version": "1.21.1-1.0.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "sodiumdynamiclights",
+      "name": "Sodium Dynamic Lights",
+      "version": "1.0.10-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/PxQSWIcD/a5ab5515213391934e18baaf487c87e4b24ebfa3_96.webp",
+      "dependencies": ["sodium"],
+      "addons": [],
+      "environment": "client_only",
+      "category": "Desempenho",
+      "tags": ["desempenho", "cliente"]
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "version": "0.8.13+mc1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+      "dependencies": null,
+      "addons": ["sodiumdynamiclights"],
+      "environment": "client_only",
+      "category": "Desempenho",
+      "tags": ["desempenho", "cliente"]
+    },
+    {
+      "id": "sophisticatedbackpacks",
+      "name": "Sophisticated Backpacks",
+      "version": "1.21.1-3.26.23.2263",
+      "modLogoUrl": "https://cdn.modrinth.com/data/TyCTlI4b/e31c7e2f8769d317339e25b2a8d1b40fbf312729_96.webp",
+      "dependencies": ["sophisticatedcore"],
+      "addons": [],
+      "category": "Armazenamento",
+      "tags": ["armazenamento"]
+    },
+    {
+      "id": "sophisticatedcore",
+      "name": "Sophisticated Core",
+      "version": "1.21.1-1.5.44.2506",
+      "modLogoUrl": "https://cdn.modrinth.com/data/nmoqTijg/83f980596761b59f5c3e4e4d2c90d031d9d69ff6.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "sophisticatedstorage",
+      "name": "Sophisticated Storage",
+      "version": "1.21.1-1.6.24.2256",
+      "modLogoUrl": "https://cdn.modrinth.com/data/hMlaZH8f/8c041db5cf8062e7471d5e239836c8b807853def_96.webp",
+      "dependencies": ["sophisticatedcore"],
+      "addons": [],
+      "category": "Armazenamento",
+      "tags": ["armazenamento"]
+    },
+    {
+      "id": "StorageDrawers",
+      "name": "Storage Drawers",
+      "version": "1.21.1-13.11.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/guitPqEi/58b4229c52876eff66c9f98a5d2a1e9b9f648501.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Armazenamento",
+      "tags": ["armazenamento"]
+    },
+    {
+      "id": "supplementaries",
+      "name": "Supplementaries",
+      "version": "1.21.1-4.1.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/fFEIiSDQ/e9f5f66fa3b67e54acb91258a1428d68311c58bc_96.webp",
+      "dependencies": ["moonlight"],
+      "addons": ["amendments"],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "toms_storage",
+      "name": "Tom's Simple Storage Mod",
+      "version": "1.21-2.4.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/XZNI4Cpy/1949d7adbf962ac86912608edfb93fa5342bffd6_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Armazenamento",
+      "tags": ["armazenamento"]
+    },
+    {
+      "id": "torchmaster",
+      "name": "Torchmaster",
+      "version": "1.21.1-21.1.13",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Tl8ESrhX/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "transparent",
+      "name": "Transparent",
+      "version": "21.1.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/zp4jb9oQ/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "environment": "client_only",
+      "category": "Desempenho",
+      "tags": ["desempenho", "cliente"]
+    },
+    {
+      "id": "voicechat",
+      "name": "Simple Voice Chat",
+      "version": "1.21.1-2.6.22",
+      "modLogoUrl": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "watut",
+      "name": "What Are They Up To (WATUT)",
+      "version": "1.21.0-1.2.7",
+      "modLogoUrl": "https://cdn.modrinth.com/data/AtB5mHky/f0809106cc4633fb64323664664280f860b080a4_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "waystones",
+      "name": "Waystones",
+      "version": "1.21.1-21.1.47",
+      "modLogoUrl": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "wits",
+      "name": "WITS (What Is This Structure?)",
+      "version": "1.3.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/AVo2esap/80264cbdd911307064a8fcd594488e50f9f874cf.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "Zeta",
+      "name": "Zeta",
+      "version": "1.1-41",
+      "modLogoUrl": "https://cdn.modrinth.com/data/MVARlG2f/d09aff2a1c134defab38a19db7c7431df8173a14_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "aeroworks",
+      "name": "CC-Aeroworks",
+      "version": "1.5.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/YJqoniYI/fe0c6c808db9dbb53b3438a2ff4cd2a06fcb16ae_96.webp",
+      "dependencies": ["create_aeronautics"],
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "athena",
+      "name": "Athena",
+      "version": "1.21.1-4.0.6",
+      "modLogoUrl": "https://cdn.modrinth.com/data/b1ZV3DIJ/3dec7dd828894a4c5c6d98eaf960e9a418647b55_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "BrandonsCore",
+      "name": "Brandon's Core",
+      "version": "1.21.1-3.2.1.309",
+      "modLogoUrl": "https://cdn.modrinth.com/data/iFDWVIFV/88eadeb39915da8aa1afdb8fbe707b3b0fc727eb_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "CodeChickenLib",
+      "name": "CodeChickenLib",
+      "version": "1.21.1-4.6.1.529",
+      "modLogoUrl": "https://cdn.modrinth.com/data/oANLGIut/db0e871aef9a2ca39abe8233735b2de0e08de31b_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "compass_to_map_journeymap",
+      "name": "Compass to Map (JourneyMap)",
+      "version": "2.1.1",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1798/683/639139057392933100.png",
+      "dependencies": ["journeymap"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "copycats",
+      "name": "Create: Copycats+",
+      "version": "3.0.11-mc.1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/UT2M39wf/17960b56556c644249686a22172eda0924f8bbe0_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "create_simulated_additions",
+      "name": "Create: Simulated Additions",
+      "version": "0.2.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/rlv7S1aF/c3b4397ee6260b5e3d590055e8d9abb13476586d_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "createaddition",
+      "name": "Create Crafts & Additions",
+      "version": "1.7.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/kU1G12Nn/d8d1ec226747a800ba175f70ad00a80f37047cb6_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "create_aeronautics",
+      "name": "Create: Aeronautics",
+      "version": "1.21.1-1.3.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/oWaK0Q19/f66b5589924884ffd81acb27f3ccb775867a962e_96.webp",
+      "dependencies": ["create", "sable"],
+      "addons": ["aeroworks"],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "createbetterfps",
+      "name": "Create: Better FPS",
+      "version": "1.21.1-1.1.5",
+      "modLogoUrl": "https://cdn.modrinth.com/data/lMYIHZNH/4f72dc6090f7cc20ebe314103151f86101bf4691_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["desempenho"]
+    },
+    {
+      "id": "createdeco",
+      "name": "Create Deco",
+      "version": "2.1.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/sMvUb4Rb/b60e1330b10bd1d7b1f2c0b7337a25f73b0eb555_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "create_stuff_additions",
+      "name": "Create Stuff & Additions",
+      "version": "1.21.1-v2.1.4b",
+      "modLogoUrl": "https://cdn.modrinth.com/data/aq9qUUQG/5bdb5c6598670bae17d6295757066d43c7364d61_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "Cucumber",
+      "name": "Cucumber Library",
+      "version": "1.21.1-8.0.16",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Rw1NrDzF/5e40444e9a7f1ddd64112b134b7abd833d30ee7d_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "derenderpatcher",
+      "name": "De-Render Patcher",
+      "version": "2.0.0",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1518/228/638985932067054866.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["desempenho"]
+    },
+    {
+      "id": "ftb_chunks",
+      "name": "FTB Chunks",
+      "version": "2101.1.24",
+      "modLogoUrl": "https://cdn.modrinth.com/data/aDOJNNsW/ebd97f2aacf72ab9c9707e142822a00f638b9006_96.webp",
+      "dependencies": ["ftb_library", "ftb_teams"],
+      "addons": [],
+      "category": "Administração",
+      "tags": ["servidor", "administração"]
+    },
+    {
+      "id": "ftb_library",
+      "name": "FTB Library",
+      "version": "2101.1.40",
+      "modLogoUrl": "https://cdn.modrinth.com/data/UNCI38gZ/95448435cb869e121d8f3db5bf42519f03dd7dcd_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "ftb_teams",
+      "name": "FTB Teams",
+      "version": "2101.1.12",
+      "modLogoUrl": "https://cdn.modrinth.com/data/WFWJ2H8D/cb4762214cc9dd5c97c6ad2f41790e629d0fb1af_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "fzzy_config",
+      "name": "Fzzy Config",
+      "version": "0.7.7+fix1+1.21",
+      "modLogoUrl": "https://cdn.modrinth.com/data/hYykXjDp/11f469b1bf1f201a95c2e3ddc09ca47d85c3ed53.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "geckolib",
+      "name": "GeckoLib",
+      "version": "1.21.1-4.9.6",
+      "modLogoUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "GeOre",
+      "name": "GeOre",
+      "version": "1.21.1-6.2.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Xw6zG9hl/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Geração de mundo",
+      "tags": ["geração de mundo"]
+    },
+    {
+      "id": "guideme",
+      "name": "GuideME",
+      "version": "21.1.22",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Ck4E7v7R/04e8cbe7daff69feb20bf114074475001d9c7be5.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "hourglass",
+      "name": "Hourglass",
+      "version": "1.21-1.3.0.0-beta1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/x6hwPhB5/b39a7e8fe7f236bb27fdc543be8650ed82772dd0_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "irons_lib",
+      "name": "Iron's Lib",
+      "version": "1.21.1-2.4.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/9nfaJPtX/0141eb545faba9513512f751fd48d426b407a8ea_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "irons_recipe_additions",
+      "name": "Iron's Spellbooks: Recipe Additions",
+      "version": "1.7",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1484/392/638964767444814488.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "journeymap",
+      "name": "JourneyMap",
+      "version": "1.21.1-6.0.10",
+      "modLogoUrl": "https://cdn.modrinth.com/data/lfHFW1mp/a1c571a21a88f6fa59eab67829f216f65ab393ee_96.webp",
+      "dependencies": null,
+      "addons": ["compass_to_map_journeymap"],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "MekanismGenerators",
+      "name": "Mekanism Generators",
+      "version": "1.21.1-10.7.19.85",
+      "modLogoUrl": "https://cdn.modrinth.com/data/OFVYKsAk/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
+      "dependencies": ["Meka"],
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "MekanismTools",
+      "name": "Mekanism Tools",
+      "version": "1.21.1-10.7.19.85",
+      "modLogoUrl": "https://cdn.modrinth.com/data/tqQpq1lt/ea185eb1300a64867f89101d4798e71a54ef6bed_96.webp",
+      "dependencies": ["Meka"],
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "mekmm",
+      "name": "MekMM",
+      "version": "1.21.1-1.4.2",
+      "modLogoUrl": "",
+      "dependencies": ["Meka"],
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "MysticalAgradditions",
+      "name": "Mystical Agradditions",
+      "version": "1.21.1-8.0.15",
+      "modLogoUrl": "https://cdn.modrinth.com/data/pl0jGXIx/f01fcb2bf148c812e0c53606b35229766b1a930e_96.webp",
+      "dependencies": ["Mystc_Agri", "Cucumber"],
+      "addons": [],
+      "category": "Agricultura",
+      "tags": ["agricultura", "comida"]
+    },
+    {
+      "id": "oritech",
+      "name": "Oritech",
+      "version": "1.2.14",
+      "modLogoUrl": "https://cdn.modrinth.com/data/4sYI62kA/e032cbed64099e56c1d005ab7717325247b81f07_96.webp",
+      "dependencies": null,
+      "addons": ["oritechthings"],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "oritechthings",
+      "name": "Oritech Things",
+      "version": "0.0.48",
+      "modLogoUrl": "https://cdn.modrinth.com/data/C7tBAibK/94eea3f01436d670bc7252259202d51603e7ec70_96.webp",
+      "dependencies": ["oritech"],
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "player_animation_lib",
+      "name": "Player Animator",
+      "version": "2.0.4+1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/IkQufrWh/2335a6eaa0276d10cf2e09e65cbaba4f03727ca3_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "powah",
+      "name": "Powah!",
+      "version": "6.2.10",
+      "modLogoUrl": "https://cdn.modrinth.com/data/KZO4S4DO/2105466943534568c3a1a837df50fd4f5f2e3e14_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "version": "1.21.1-2.0.6",
+      "modLogoUrl": "https://cdn.modrinth.com/data/T9PomCSv/8c0a8c64c9a5a8d446d0aa23d244cb9b52314a1d.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "SimplySwords",
+      "name": "Simply Swords",
+      "version": "1.70.2-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/bK3Ubu9p/9d244d5a3b7a3a15ffa749d941fb6c40445afcdd_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "SimplyTooltips",
+      "name": "Simply Tooltips",
+      "version": "0.1.5",
+      "modLogoUrl": "https://cdn.modrinth.com/data/6avVoBVB/c040fc973fff175c90ebc4382ee29d86fec98884_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "Snad",
+      "name": "Snad",
+      "version": "21.1.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/z2LdIAgk/408fd68da183cba2e61c14479e653a94651c4432.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Agricultura",
+      "tags": ["agricultura", "comida"]
+    },
+    {
+      "id": "tiabcurio",
+      "name": "TIAB Curio",
+      "version": "1.21.1-3.0.1",
+      "modLogoUrl": "",
+      "dependencies": ["tiab"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "tiab",
+      "name": "Time Is a Bottle",
+      "version": "6.5.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/iheu8Wdl/440f76c12781b0fdfbc700f2df93812df895269b_96.webp",
+      "dependencies": null,
+      "addons": ["tiabcurio"],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "betteradvancedtooltips",
+      "name": "Better Advanced Tooltips",
+      "version": "2101.1.0-build.5",
+      "modLogoUrl": "https://cdn.modrinth.com/data/iHLDc0eo/c9d197ad33e03f6aea3bcb566f885f24193141a0_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "blockui",
+      "name": "BlockUI",
+      "version": "1.0.209-1.21.1",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/428/499/637661837198057505.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "Clumps",
+      "name": "Clumps",
+      "version": "1.21.1-19.0.0.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["desempenho"]
+    },
+    {
+      "id": "cozyapartments",
+      "name": "Cozy Apartments",
+      "version": "1.21.1-v1.2",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1723/142/639096275929397890.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Decoração",
+      "tags": ["decoração"]
+    },
+    {
+      "id": "domum_ornamentum",
+      "name": "Domum Ornamentum",
+      "version": "1.0.231-main",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1595/54/639031310482594840.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Construção",
+      "tags": ["construção", "decoração"]
+    },
+    {
+      "id": "euru",
+      "name": "Extra Utilities: Reutilized",
+      "version": "0.2.0-PR_3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/i1MxpIEW/fe993c822fc7e191a62af577a35086dbeac69719.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "FluxNetworks",
+      "name": "Flux Networks",
+      "version": "1.21.1-8.0.0",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/46/154/64/64/636051356428336066.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "ImmersiveVehicles",
+      "name": "Immersive Vehicles (MTS)",
+      "version": "1.21.1-24.0.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/sxgM8KDu/e14e8b90e113534b5b03f6a4b365b232b43115c1_96.webp",
+      "dependencies": null,
+      "addons": ["mts_official_pack", "OAmP", "mtscollisionvehicledamage"],
+      "category": "Veículos",
+      "tags": ["veículos", "transporte"]
+    },
+    {
+      "id": "mtscollisionvehicledamage",
+      "name": "MTS Collision Vehicle Damage",
+      "version": "1.0.1",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/2043/338/639248418351772537.png",
+      "dependencies": ["ImmersiveVehicles"],
+      "addons": [],
+      "category": "Veículos",
+      "tags": ["veículos", "transporte"]
+    },
+    {
+      "id": "mts_official_pack",
+      "name": "MTS Official Pack",
+      "version": "1.21.1-V29",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1719/41/639093081023720973.gif",
+      "dependencies": ["ImmersiveVehicles"],
+      "addons": [],
+      "category": "Veículos",
+      "tags": ["veículos", "transporte"]
+    },
+    {
+      "id": "kubejs_create",
+      "name": "KubeJS Create",
+      "version": "2101.3.1-build.18",
+      "modLogoUrl": "https://cdn.modrinth.com/data/T38eAZQC/a64dad7d028d11258640b48798614759ae1fb2a4_96.webp",
+      "dependencies": ["kubejs", "create"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "kubejs",
+      "name": "KubeJS",
+      "version": "2101.7.2-build.381",
+      "modLogoUrl": "https://cdn.modrinth.com/data/umyGl7zF/ced768ee05e293837a24eacf00838061e02964a0_96.webp",
+      "dependencies": ["rhino"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "kubejsprojecte",
+      "name": "KubeJS ProjectE",
+      "version": "1.3.3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/dUZu68KJ/67f29a6b0f2a04ab4fcb5b945cb3deb458bece59_96.webp",
+      "dependencies": ["kubejs", "projectE"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "minecolonies",
+      "name": "MineColonies",
+      "version": "1.1.1420-1.21.1",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1002/864/256/256/638523273354418238.png",
+      "dependencies": [
+        "structurize",
+        "blockui",
+        "domum_ornamentum",
+        "multipiston"
+      ],
+      "addons": ["smallcolonies", "towntalk"],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "multipiston",
+      "name": "Multi-Piston",
+      "version": "1.2.58-1.21.1",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1992/886/639226860193572754.jpg",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "OAmP",
+      "name": "IV - Official Automobile Pack (OAmP)",
+      "version": "1.21.1-V3",
+      "modLogoUrl": "https://cdn.modrinth.com/data/OP76SB7W/7a54343f183fd65069ad268774aac1ab62d31766_96.webp",
+      "dependencies": ["ImmersiveVehicles", "mts_official_pack"],
+      "addons": [],
+      "category": "Veículos",
+      "tags": ["veículos", "transporte"]
+    },
+    {
+      "id": "projectE",
+      "name": "ProjectE",
+      "version": "1.21.1-PE1.1.0",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/14/116/64/64/635585771940921304.png",
+      "dependencies": null,
+      "addons": ["kubejsprojecte"],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "Rampart",
+      "name": "Rampart",
+      "version": "1.1.0+1.21.1",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1199/99/638775549681528073.jpg",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "Rats",
+      "name": "Rats",
+      "version": "8.1.3.9-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/USfcIkVh/4129d58c6e15826cb03928cafac317cf737c2c47_96.webp",
+      "dependencies": ["bookshelf"],
+      "addons": [],
+      "category": "Combate",
+      "tags": ["combate"]
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino",
+      "version": "2101.2.7-build.85",
+      "modLogoUrl": "https://cdn.modrinth.com/data/sk9knFPE/fd4ab05472a7e28fbd62054e5640ef61308cc4a6_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "sgjourney",
+      "name": "Stargate Journey",
+      "version": "1.21.1-0.6.55",
+      "modLogoUrl": "https://cdn.modrinth.com/data/qlc8dxM6/5bf11aa38de0c0836b6713911657e06b58a4b376_96.webp",
+      "dependencies": ["geckolib"],
+      "addons": [],
+      "category": "Exploração",
+      "tags": ["exploração"]
+    },
+    {
+      "id": "smallcolonies",
+      "name": "SmallColonies",
+      "version": "1.21.1-v1.8",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1243/112/638812841223109018.png",
+      "dependencies": ["minecolonies"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "structurize",
+      "name": "Structurize",
+      "version": "1.0.840-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Wd844r7Q/icon.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "sfm",
+      "name": "Super Factory Manager (SFM)",
+      "version": "MC1.21.1-4.34.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/cYQ7WdVe/b4929746b3300946b50504ed9f62e2e30d6964dc_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["tecnologia", "máquinas"]
+    },
+    {
+      "id": "towntalk",
+      "name": "TownTalk",
+      "version": "1.2.0",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/862/543/638271112823359130.png",
+      "dependencies": ["minecolonies"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "Vampirism",
+      "name": "Vampirism",
+      "version": "1.21-1.10.13",
+      "modLogoUrl": "https://cdn.modrinth.com/data/jVZ0F1wn/icon.png",
+      "dependencies": null,
+      "addons": ["Werewolves"],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "Werewolves",
+      "name": "Werewolves",
+      "version": "1.21-2.0.3.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/3ElBohKg/icon.png",
+      "dependencies": ["Vampirism"],
+      "addons": [],
+      "category": "Magia",
+      "tags": ["magia"]
+    },
+    {
+      "id": "cloth_config",
+      "name": "Cloth Config API",
+      "version": "15.0.140",
+      "modLogoUrl": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "customplayermodels",
+      "name": "Customizable Player Models",
+      "version": "1.21-0.6.27a",
+      "modLogoUrl": "https://cdn.modrinth.com/data/h1E7sQNL/e9535e89447a025e014f9a319d752861982f97fa_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "data_anchor",
+      "name": "Data Anchor",
+      "version": "1.21.1-2.0.0.18",
+      "modLogoUrl": "https://cdn.modrinth.com/data/z2XEADmE/5dc6ca415537540bbe4f75e324aebb4e327148bc.png",
+      "dependencies": null,
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["utilidade"]
+    },
+    {
+      "id": "iris",
+      "name": "Iris Shaders",
+      "version": "1.8.14-beta.1+mc1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+      "dependencies": ["sodium"],
+      "addons": [],
+      "environment": "client_only",
+      "category": "Cliente",
+      "tags": ["cliente", "interface"]
+    },
+    {
+      "id": "midnightlib",
+      "name": "MidnightLib",
+      "version": "1.10.0+1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/codAaoxh/76ce92742fea39dadbf9a68a389b4690f10ebd52_96.webp",
+      "dependencies": null,
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "via_romana",
+      "name": "Via Romana",
+      "version": "2.2.3+1.21.1-neoforge",
+      "dependencies": ["midnightlib"],
+      "modLogoUrl": "https://cdn.modrinth.com/data/FVToiKwr/7408360fe3e1d37451987f8efead8aa4a0089a87.webp",
+      "addons": [],
+      "category": "Exploração",
+      "tags": ["exploração"]
+    },
+    {
+      "id": "bettersearch",
+      "name": "Better Search",
+      "version": "1.6.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/URxm65AM/4f570685f26f316bc6cf48c25a2014263407ab3e.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["busca", "interface"]
+    },
+    {
+      "id": "bookshelf",
+      "name": "Bookshelf",
+      "version": "21.1.81",
+      "modLogoUrl": "https://cdn.modrinth.com/data/uy4Cnpcm/002e73d916fb63c9c85e212ac47fde4ef9c4a65f.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "cashessentials",
+      "name": "Cash Essentials",
+      "version": "1.0-SNAPSHOT",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1780/840/639129905928927257.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Administração",
+      "tags": ["servidor", "economia"]
+    },
+    {
+      "id": "crashassistant",
+      "name": "Crash Assistant",
+      "version": "1.11.12",
+      "modLogoUrl": "https://cdn.modrinth.com/data/ix1qq8Ux/0850872f4de156ee91a8b1d1f71615cb4615bfa4_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["diagnóstico", "cliente"]
+    },
+    {
+      "id": "crashutilities",
+      "name": "Crash Utilities",
+      "version": "9.0.4",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/2131/431/639279861552773127.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["diagnóstico"]
+    },
+    {
+      "id": "cupboard",
+      "name": "Cupboard",
+      "version": "4.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/ZOgCd8lk/80e12afb431abad0ba098eb30a93890222ad4b27_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "emotecraft",
+      "name": "Emotecraft",
+      "version": "2.4.12",
+      "modLogoUrl": "https://cdn.modrinth.com/data/pZ2wrerK/eed7e2c9851392e5879c7d7cb763f142f124e6d2_96.webp",
+      "dependencies": [],
+      "addons": ["emotecraft_borrow_their_emote"],
+      "category": "Utilidade",
+      "tags": ["emotes", "social", "multiplayer"]
+    },
+    {
+      "id": "emotecraft_borrow_their_emote",
+      "name": "Emotecraft: Borrow Their Emote",
+      "version": "1.0.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/KM1YbXvb/bb0541eadd779d3542c7c93e27eeca6d482d73e3_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["emotes", "social"]
+    },
+    {
+      "id": "fdbosses",
+      "name": "Qliphoth Awakening",
+      "version": "3.2",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/thumbnails/1584/799/64/64/639025679151755863_animated.gif",
+      "dependencies": ["fdlib"],
+      "addons": [],
+      "category": "Combate",
+      "tags": ["chefes"]
+    },
+    {
+      "id": "fdlib",
+      "name": "FDLib",
+      "version": "1.0.9",
+      "modLogoUrl": "https://cdn.modrinth.com/data/LcmGQfK2/6e3055b018e0e39283eefe62577b3d56d924c323.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "Farmer's Delight"]
+    },
+    {
+      "id": "idas",
+      "name": "Integrated Dungeons and Structures",
+      "version": "1.14.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Z8OZShAU/914c274ee6f427a1792020e467581b8e3ec8d6c8_96.webp",
+      "dependencies": ["integrated_api"],
+      "addons": [],
+      "category": "Exploração",
+      "tags": ["estruturas", "geração de mundo"]
+    },
+    {
+      "id": "imm",
+      "name": "Integrated Mowzie's Mobs",
+      "version": "1.3.2-1.21.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/D0BAyuxZ/0f92accb1a1b7284e6f36c64b4cfc6b1af2f979d_96.webp",
+      "dependencies": ["mowziesmobs", "integrated_api"],
+      "addons": [],
+      "category": "Exploração",
+      "tags": ["estruturas", "aventura", "geração de mundo"]
+    },
+    {
+      "id": "incontrol",
+      "name": "In Control!",
+      "version": "10.3.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/KpICtuVx/044e413fb2edae8da9b16bbc8f0970e525cf25fa_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Administração",
+      "tags": ["configuração", "mobs", "servidor"]
+    },
+    {
+      "id": "integrated_api",
+      "name": "Integrated API",
+      "version": "1.10.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/V6fKbpBN/e3aa827d1554ba42417df026efc6828d63805bc5_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "integrated_cataclysm",
+      "name": "Integrated Cataclysm",
+      "version": "1.0.6",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/1354/691/638880147819701225.png",
+      "dependencies": ["integrated_api", "cataclysm"],
+      "addons": [],
+      "category": "Exploração",
+      "tags": ["Cataclysm", "estruturas"]
+    },
+    {
+      "id": "integrated_patches",
+      "name": "Integrated Patches",
+      "version": "1.3.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/Yysh5NsL/5f62e84705de55cc4f93e98bf8d248b3e675c8cf_96.webp",
+      "dependencies": ["integrated_api"],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["compatibilidade"]
+    },
+    {
+      "id": "integrated_stronghold",
+      "name": "Integrated Stronghold",
+      "version": "1.2.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/KUJdfPQz/6473ca68ab7b67213064067d3c4ac98746706a9d_96.webp",
+      "dependencies": ["integrated_api"],
+      "addons": [],
+      "category": "Exploração",
+      "tags": ["estruturas", "geração de mundo"]
+    },
+    {
+      "id": "lionfishapi",
+      "name": "Lionfish API",
+      "version": "3.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/FoVacERa/7b51d905c1cb378b9fa99327107b9d518effe54e.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "lodestone",
+      "name": "Lodestone",
+      "version": "1.8.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/bN3xUWdo/30bc21dd6229186e231fd3b28d64619912354ccf_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "malum",
+      "name": "Malum",
+      "version": "1.8.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/jgzwYsAN/ca6c59690727d39fd048b22a9be183f96c5d4d81_96.webp",
+      "dependencies": ["lodestone", "moonlight"],
+      "addons": ["malumarma"],
+      "category": "Magia",
+      "tags": ["magia", "exploração"]
+    },
+    {
+      "id": "malumarma",
+      "name": "Malum: Armor",
+      "version": "1.0.5",
+      "modLogoUrl": "",
+      "dependencies": [],
+      "addons": [],
+      "category": "Magia",
+      "tags": ["addon", "armaduras"]
+    },
+    {
+      "id": "maxhealthfix",
+      "name": "Max Health Fix",
+      "version": "21.1.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/mH8wdmqr/fdea4e7ae92a45f6f9742865d260a284a8585e35_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["correção", "vida"]
+    },
+    {
+      "id": "mossylib",
+      "name": "MossyLib",
+      "version": "2.0.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/ffLDUGbm/1787470c1ca81b2d0e0b3a9370d6f039d4f13207_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "mowziesmobs",
+      "name": "Mowzie's Mobs",
+      "version": "1.8.2",
+      "modLogoUrl": "https://cdn.modrinth.com/data/BFbX9xcm/9a003725e2cf1cbe4e42807d394b87710b5c3e4d.png",
+      "dependencies": ["geckolib", "lionfishapi"],
+      "addons": ["imm"],
+      "category": "Combate",
+      "tags": ["criaturas", "chefes"]
+    },
+    {
+      "id": "multiplayerbosses",
+      "name": "Multiplayer Bosses",
+      "version": "1.0.0",
+      "modLogoUrl": "https://cdn.modrinth.com/data/NM5vwUDS/1d59d40e732cabe11eff216923b6d7a12b04ea02_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Combate",
+      "tags": ["chefes", "multiplayer"]
+    },
+    {
+      "id": "prickle",
+      "name": "Prickle",
+      "version": "21.1.11",
+      "modLogoUrl": "https://cdn.modrinth.com/data/aaRl8GiW/36749d1d2d87d14d7f703b18e8726c7b78057abb.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["biblioteca", "dependência"]
+    },
+    {
+      "id": "smoothchunk",
+      "name": "Smooth Chunk",
+      "version": "4.4",
+      "modLogoUrl": "https://cdn.modrinth.com/data/wZBcU5NC/95b9114161db781473c524bab2e47f2469585e84_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Desempenho",
+      "tags": ["servidor", "chunks"]
+    },
+    {
+      "id": "spark",
+      "name": "spark",
+      "version": "1.10.124",
+      "modLogoUrl": "https://cdn.modrinth.com/data/l6YH9Als/61a777dd08a8447ac93e8b6372e6d27d48cd1e1a_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Administração",
+      "tags": ["diagnóstico", "desempenho", "servidor"]
+    },
+    {
+      "id": "wayward_attributes",
+      "name": "Wayward Attributes",
+      "version": "1.1.1",
+      "modLogoUrl": "https://cdn.modrinth.com/data/KLfa0Tw8/90847d23801758bc23ae90220716c76a4abf5d02.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Biblioteca",
+      "tags": ["atributos", "dependência"]
+    },
+    {
+      "id": "cataclysm",
+      "name": "L_Ender's Cataclysm",
+      "version": "1.21.1-3.33",
+      "modLogoUrl": "https://cdn.modrinth.com/data/46KJle7n/4de43b519c4b4ce09c5a3155e908da446dbf455a_96.webp",
+      "dependencies": ["lionfishapi"],
+      "addons": ["integrated_cataclysm"],
+      "category": "Combate",
+      "tags": ["chefes", "aventura", "criaturas"]
+    },
+    {
+      "id": "ExtremeSoundMuffler",
+      "name": "Extreme Sound Muffler",
+      "version": "3.57",
+      "modLogoUrl": "https://cdn.modrinth.com/data/5IIKsxiL/16e3fd2ee3296e4fc9503df05b73b42011f5505c_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Utilidade",
+      "tags": ["áudio", "sons"]
+    },
+    {
+      "id": "mob_grinding_utils",
+      "name": "Mob Grinding Utils",
+      "version": "1.1.10+mc1.21.1",
+      "modLogoUrl": "https://media.forgecdn.net/avatars/220/192/637019060723649373.png",
+      "dependencies": [],
+      "addons": [],
+      "category": "Tecnologia",
+      "tags": ["mobs", "automação", "farm"]
+    },
+    {
+      "id": "Re-Avaritia",
+      "name": "Re-Avaritia",
+      "version": "1.4.4-release",
+      "modLogoUrl": "https://cdn.modrinth.com/data/QeB3NRC5/1210384df94542778a35b4dc803de45e25cdf89b_96.webp",
+      "dependencies": [],
+      "addons": [],
+      "category": "Combate",
+      "tags": ["Avaritia", "endgame", "crafting"]
+    }
+  ]
 }
