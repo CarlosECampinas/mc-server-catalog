@@ -12,8 +12,9 @@
     "id": "yukina",
     "nickname": "YukinaTS",
     "name": "Yukina",
-    "playerSkinImage": "/imgs/skins/null.png",
-    "capeUrl": "/imgs/capes/CoinCape.png",
+    "playerSkinImage": "/imgs/skins/YukinaTsNeko(New).png",
+    "PlayerSkinAltImage": "/imgs/skins/YukinaTs(New).png",
+    "capeUrl": "",
     "mod1": "Rats",
     "mod2": "minecolonies"
   },
@@ -46,10 +47,20 @@
     "mod2": "FluxNetworks"
   },
   {
-    "id": "Hunter",
-    "nickname": "Hunter",
+    "id": "axyoy",
+    "nickname": "Axyoy",
+    "name": "",
+    "playerSkinImage": "/imgs/skins/axyoymale.png",
+    "PlayerSkinAltImage": "/imgs/skins/axyoyfemale.png",
+    "capeUrl": "",
+    "mod1": "projectE",
+    "mod2": "icefire"
+  },
+  {
+    "id": "Kai",
+    "nickname": "Kai_pizzaiolo",
     "name": "unknow",
-    "playerSkinImage": "/imgs/skins/null.png",
+    "playerSkinImage": "/imgs/skins/Kai.png",
     "capeUrl": "",
     "mod1": "projectE",
     "mod2": "icefire"
@@ -80,14 +91,14 @@
     "name": "Kevin",
     "playerSkinImage": "/imgs/skins/Kevin.png",
     "capeUrl": "",
-    "mod1": "avaritia",
-    "mod2": ""
+    "mod1": "Re-Avaritia",
+    "mod2": "euru"
   },
   {
     "id": "black",
     "nickname": "Sr_black",
     "name": "Sr_black",
-    "playerSkinImage": "/imgs/skins/null.png",
+    "playerSkinImage": "/imgs/skins/SrBlack.png",
     "capeUrl": "",
     "mod1": "sgjourney",
     "mod2": "Werewolves"
@@ -96,7 +107,7 @@
     "id": "Quixote",
     "nickname": "Don_Quixote",
     "name": "Lucas",
-    "playerSkinImage": "/imgs/skins/null.png",
+    "playerSkinImage": "/imgs/skins/don-quixote_1.png",
     "capeUrl": "",
     "mod1": "",
     "mod2": ""

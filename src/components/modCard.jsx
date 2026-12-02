@@ -100,7 +100,14 @@ export default function ModCard({ modId, previewOnClick = false }) {
               <h4 className="truncate text-xs text-gray-500 sm:text-sm">V: {mod ? mod.version : "Unknown"}</h4>
             </div>
           )}
-
+          {mod?.category && (
+            <div className="mt-2 flex flex-wrap gap-1.5">
+              <span className="rounded-full border border-lime-300/20 bg-lime-300/10 px-2 py-0.5 text-[10px] font-semibold text-lime-200">{mod.category}</span>
+              {(mod.tags || []).filter((tag) => tag.toLowerCase() !== mod.category.toLowerCase()).slice(0, 2).map((tag) => (
+                <span key={tag} className="rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[10px] text-gray-300">{tag}</span>
+              ))}
+            </div>
+          )}
         </div>
       </div>
 

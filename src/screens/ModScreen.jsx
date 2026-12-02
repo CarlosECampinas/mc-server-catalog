@@ -5,22 +5,27 @@ import modList from "../assets/data/mods.json";
 
 export default function ModScreen() {
   const [searchTerm, setSearchTerm] = useState("");
+  const [showClientOnly, setShowClientOnly] = useState(false);
+  const [selectedCategory, setSelectedCategory] = useState("");
+  const [selectedTag, setSelectedTag] = useState("");
   const mods = Array.isArray(modList?.mods) ? modList.mods : [];
+  const categories = [...new Set(mods.map((mod) => mod.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, "pt-BR"));
+  const tags = [...new Set(mods.flatMap((mod) => mod.tags || []))].sort((a, b) => a.localeCompare(b, "pt-BR"));
 
   const filteredMods = useMemo(() => {
     const query = searchTerm.trim().toLowerCase();
-    if (!query) return mods;
-
     return mods.filter((mod) => {
+      if (showClientOnly && mod?.environment !== "client_only") return false;
+      if (selectedCategory && mod?.category !== selectedCategory) return false;
+      if (selectedTag && !mod?.tags?.includes(selectedTag)) return false;
       const name = (mod?.name || "").toLowerCase();
       const id = (mod?.id || "").toLowerCase();
       const version = (mod?.version || "").toLowerCase();
+      const searchableTags = (mod?.tags || []).join(" ").toLowerCase();
 
-      return (
-        name.includes(query) || id.includes(query) || version.includes(query)
-      );
+      return !query || name.includes(query) || id.includes(query) || version.includes(query) || searchableTags.includes(query);
     });
-  }, [mods, searchTerm]);
+  }, [mods, searchTerm, showClientOnly, selectedCategory, selectedTag]);
 
   return (
     <main className="min-h-[calc(100vh-68px)] bg-gray-950 px-4 py-8 text-white sm:px-6 sm:py-10">
@@ -38,7 +43,7 @@ export default function ModScreen() {
             </div>
             <div className="flex items-center gap-2 self-start rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold sm:self-auto">
               <Package className="h-4 w-4 text-lime-300" />
-              <span>{searchTerm.trim() ? `${filteredMods.length} de ${mods.length} mods` : `${mods.length} mods cadastrados`}</span>
+              <span>{showClientOnly ? `${filteredMods.length} mods só de cliente` : searchTerm.trim() ? `${filteredMods.length} de ${mods.length} mods` : `${mods.length} mods cadastrados`}</span>
             </div>
           </div>
         </section>
@@ -57,6 +62,29 @@ export default function ModScreen() {
               <X className="h-4 w-4" />
             </button>
           )}
+        </div>
+
+        <div className="mb-5 flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            onClick={() => setShowClientOnly((current) => !current)}
+            aria-pressed={showClientOnly}
+            className={`rounded-xl border px-4 py-2 text-sm font-semibold transition ${showClientOnly ? "border-amber-300/40 bg-amber-300/10 text-amber-200" : "border-white/10 bg-gray-900 text-gray-300 hover:border-white/20 hover:text-white"}`}
+          >
+            {showClientOnly ? "Exibindo mods só de cliente" : "Ver mods só de cliente"}
+          </button>
+          {showClientOnly && <p className="text-xs text-gray-400">Não instale estes mods no servidor dedicado. A lista inclui apenas os identificados como exclusivos do cliente.</p>}
+          <label className="sr-only" htmlFor="mod-category">Filtrar por tipo</label>
+          <select id="mod-category" value={selectedCategory} onChange={(event) => setSelectedCategory(event.target.value)} className="rounded-xl border border-white/10 bg-gray-900 px-4 py-2 text-sm text-gray-200 outline-none focus:border-lime-300/50">
+            <option value="">Todos os tipos</option>
+            {categories.map((category) => <option key={category} value={category}>{category}</option>)}
+          </select>
+          <label className="sr-only" htmlFor="mod-tag">Filtrar por tag</label>
+          <select id="mod-tag" value={selectedTag} onChange={(event) => setSelectedTag(event.target.value)} className="rounded-xl border border-white/10 bg-gray-900 px-4 py-2 text-sm text-gray-200 outline-none focus:border-lime-300/50">
+            <option value="">Todas as tags</option>
+            {tags.map((tag) => <option key={tag} value={tag}>{tag}</option>)}
+          </select>
+          {(selectedCategory || selectedTag || showClientOnly) && <button type="button" onClick={() => { setSelectedCategory(""); setSelectedTag(""); setShowClientOnly(false); }} className="rounded-xl px-3 py-2 text-sm text-gray-400 transition hover:text-white">Limpar filtros</button>}
         </div>
 
         {filteredMods.length === 0 ? (
