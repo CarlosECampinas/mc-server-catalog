@@ -109,7 +109,16 @@
     "name": "Lucas",
     "playerSkinImage": "/imgs/skins/don-quixote_1.png",
     "capeUrl": "",
-    "mod1": "",
+    "mod1": "pointblank",
     "mod2": ""
+  },
+  {
+    "id": "oTop",
+    "nickname": "oTop",
+    "name": "oTop",
+    "playerSkinImage": "/imgs/skins/null.png",
+    "capeUrl": "",
+    "mod1": "ars_nouveau",
+    "mod2": "occultism"
   }
 ]
