@@ -110,15 +110,24 @@
     "playerSkinImage": "/imgs/skins/don-quixote_1.png",
     "capeUrl": "",
     "mod1": "pointblank",
-    "mod2": ""
+    "mod2": "chromeware"
   },
   {
     "id": "oTop",
-    "nickname": "oTop",
+    "nickname": "OTOP_",
     "name": "oTop",
-    "playerSkinImage": "/imgs/skins/null.png",
+    "playerSkinImage": "/imgs/skins/OTOP_.png",
     "capeUrl": "",
     "mod1": "ars_nouveau",
     "mod2": "occultism"
+  },
+  {
+    "id": "vitor",
+    "nickname": "J0jaC0la",
+    "name": "vitor",
+    "playerSkinImage": "/imgs/skins/null.png",
+    "capeUrl": "",
+    "mod1": "",
+    "mod2": ""
   }
 ]
