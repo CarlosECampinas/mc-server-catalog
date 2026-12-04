@@ -1731,7 +1731,7 @@
         {
             "id": "mtscollisionvehicledamage",
             "name": "MTS Collision Vehicle Damage",
-            "version": "1.0.1",
+            "version": "2.0.0",
             "modLogoUrl": "https://media.forgecdn.net/avatars/2043/338/639248418351772537.png",
             "dependencies": [
                 "ImmersiveVehicles"
@@ -2796,6 +2796,49 @@
             "tags": [
                 "iluminação",
                 "server-side"
+            ]
+        },
+        {
+            "id": "allthemodium",
+            "name": "Allthemodium",
+            "version": "3.2.1",
+            "modLogoUrl": "",
+            "dependencies": [],
+            "addons": [],
+            "category": "Geracao de mundo",
+            "tags": [
+                "mineracao",
+                "minerios",
+                "dimensoes"
+            ]
+        },
+        {
+            "id": "CityCraft",
+            "name": "City Craft",
+            "version": "2.11.2",
+            "modLogoUrl": "",
+            "dependencies": [],
+            "addons": [],
+            "category": "Construcao",
+            "tags": [
+                "decoracao",
+                "cidade",
+                "construcao"
+            ]
+        },
+        {
+            "id": "JustEnoughGuns",
+            "name": "Just Enough Guns New",
+            "version": "0.16.1",
+            "modLogoUrl": "",
+            "dependencies": [
+                "geckolib"
+            ],
+            "addons": [],
+            "category": "Combate",
+            "tags": [
+                "armas",
+                "combate"
             ]
         }
     ]

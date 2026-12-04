@@ -72,7 +72,7 @@
     "playerSkinImage": "/imgs/skins/TemBread.png",
     "PlayerSkinAltImage": "/imgs/skins/TemBread_2.png",
     "capeUrl": "",
-    "mod1": "SimplySwords",
+    "mod1": "",
     "mod2": "Just Enough Guns New"
   },
   {
@@ -127,7 +127,7 @@
     "name": "vitor",
     "playerSkinImage": "/imgs/skins/null.png",
     "capeUrl": "",
-    "mod1": "",
+    "mod1": "allthemodium",
     "mod2": ""
   }
 ]
